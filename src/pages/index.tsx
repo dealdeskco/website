@@ -48,7 +48,7 @@ export default function Home(): React.ReactElement {
             <h1 className={`${s.h1} ${s.h1Three}`}>
               <Translate id="home.h1.a">Deal Desk does two things.</Translate>{' '}
               <em><Translate id="home.h1.b">Simplifies the work you have.</Translate></em>{' '}
-              <em className={s.blue}><Translate id="home.h1.c">Finds the work you want.</Translate></em>
+              <em className={s.green}><Translate id="home.h1.c">Finds the work you want.</Translate></em>
             </h1>
             <p className={`${s.lede} ${s.ledeInk}`}><Translate id="home.lede">One organized virtual desk for your clients, paperwork, and next big opportunity.</Translate></p>
           </div>

@@ -157,7 +157,7 @@ export default function Pricing(): React.ReactElement {
         </div>
 
         {/* Mirrors plans.mjs ADDONS in the application (rfp_std, rfp_pro). */}
-        <section className={`${s.section} ${s.navy}`} id="rfp">
+        <section className={`${s.section} ${s.evergreen}`} id="rfp">
           <div className={s.wrap}>
             <div className={own.bids}>
               <div>

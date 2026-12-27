@@ -1,8 +1,8 @@
-.bids { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); background: var(--mist); border-radius: 4px; }
+.bids { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); background: var(--sage); border-radius: 4px; }
 .bids > div { padding: clamp(1.5rem, 3.4vw, 2.6rem); }
-.tier { border-left: 1px solid #cbd5dd; }
+.tier { border-left: 1px solid #cbd8c8; }
 .tier h3 { font-family: var(--sans); font-size: 1.05rem; font-weight: 600; letter-spacing: 0; margin: 0; }
 .tier p { margin: 0; color: var(--ink-soft); line-height: 1.5; }
 .tier .price { font-family: var(--serif); font-size: 3rem; line-height: 1.2; color: var(--ink); margin: 0.4rem 0 0.5rem; }
 .price span { font-family: var(--sans); font-size: 1rem; color: var(--ink-soft); margin-left: 0.2rem; }
-@media (max-width: 860px) { .bids { grid-template-columns: minmax(0, 1fr); } .tier { border-left: 0; border-top: 1px solid #cbd5dd; } }
+@media (max-width: 860px) { .bids { grid-template-columns: minmax(0, 1fr); } .tier { border-left: 0; border-top: 1px solid #cbd8c8; } }

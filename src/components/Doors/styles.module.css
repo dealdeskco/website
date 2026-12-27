@@ -1,7 +1,11 @@
 .doors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .door { display: flex; flex-direction: column; padding: clamp(1.6rem, 3vw, 2.4rem) clamp(1.4rem, 3vw, 2.4rem) 0; border-radius: 4px; overflow: hidden; }
 .berry { background: var(--blush); --accent: var(--ink-sig); --accent-deep: var(--ink-sig-deep); }
-.navy { background: var(--mist); --accent: #16263d; --accent-deep: #0c1828; }
+.evergreen { background: var(--sage); --accent: var(--evergreen); --accent-deep: var(--evergreen-deep); }
+/* Gold only as thread: the checks, and a hairline across the top. */
+.evergreen { box-shadow: inset 0 3px 0 var(--gold); }
+.evergreen .does path { stroke: var(--gold); }
+.evergreen .inboxTop { border-bottom-color: var(--gold); }
 .kind { font-size: 0.98rem; font-weight: 600; color: var(--accent); margin: 0 0 0.5rem; }
 .door h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 3.1vw, 2.55rem); line-height: 1.1; margin: 0 0 0.9rem; }
 .door h2 a { color: var(--ink); text-decoration: none; }
@@ -26,7 +30,7 @@
 .note { position: absolute; left: 0; top: 26px; width: 47%; background: #fffdf6; padding: 1rem 1.1rem 1.4rem; font-family: var(--serif); font-style: italic; font-size: 1.1rem; line-height: 1.35; color: var(--ink); transform: rotate(-2.5deg); box-shadow: 0 6px 18px rgba(80, 30, 48, 0.12); animation: settle 0.6s ease-out both; }
 .paper { position: absolute; right: 0; top: 0; width: 49%; height: 250px; background: #fff; padding: 1rem 1.2rem; box-shadow: 0 8px 28px rgba(80, 30, 48, 0.14); animation: rise 0.7s 0.55s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
 .paperTop { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.9rem; }
-.paperTop i { width: 26px; height: 26px; border-radius: 50%; background: var(--accent); }
+.paperTop i { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); }
 .paperTop b { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; color: var(--ink); }
 .paper u { display: block; height: 7px; border-radius: 4px; background: #ece6e2; margin-bottom: 9px; transform-origin: left; animation: write 0.35s ease-out both; }
 .paper u:nth-of-type(1) { animation-delay: 1.15s; }
@@ -53,4 +57,4 @@
 @keyframes dim { to { color: #a3abb5; } }
 
 @media (max-width: 860px) { .doors { grid-template-columns: minmax(0, 1fr); } }
-@media (max-width: 420px) { .note { font-size: 1rem; padding: 0.8rem 0.9rem 1rem; } .paper { padding: 0.9rem; } }
+@media (max-width: 420px) { .note { font-size: 1rem; padding: 0.8rem 0.9rem 1rem; } .paper { padding: 0.9rem 0.8rem; } .paperTop i { width: 20px; height: 20px; } .paperTop b { font-size: 1.02rem; } }

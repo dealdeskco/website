@@ -102,7 +102,7 @@ export default function Doors(): React.ReactElement {
         </div>
         <Stage><QuoteScene key={quote} /></Stage>
       </section>
-      <section className={`${styles.door} ${styles.navy}`} onMouseEnter={() => setBid((n) => n + 1)}>
+      <section className={`${styles.door} ${styles.evergreen}`} onMouseEnter={() => setBid((n) => n + 1)}>
         <p className={styles.kind}><Translate id="doors.bid.kind">Grow your business</Translate></p>
         <h2><Link to="/rfp"><Translate id="doors.bid.h">Contracts & grants</Translate></Link></h2>
         <p className={styles.from}><Translate id="doors.bid.from">From finding opportunities to applying.</Translate></p>

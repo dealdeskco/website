@@ -139,7 +139,7 @@ const config: Config = {
           'quote software, proposal software, e-signature, small business proposals, estimate software, RFP response software, government contracts, grant applications',
       },
     ],
-    // One look, on purpose: ivory, berry and navy are the brand.
+    // One look, on purpose: ivory, berry and evergreen are the brand.
     colorMode: {defaultMode: 'light', disableSwitch: true, respectPrefersColorScheme: false},
     navbar: {
       title: 'Deal Desk',

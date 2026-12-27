@@ -45,7 +45,7 @@ export default function Faq(): React.ReactElement {
         </header>
         <div className={`${s.narrow} ${own.groups}`}>
           {groups.map((g) => (
-            <section key={g.id} id={g.id} className={g.id === 'bids' ? s.navy : s.berry}>
+            <section key={g.id} id={g.id} className={g.id === 'bids' ? s.evergreen : s.berry}>
               <h2 className={own.group}>{g.title}</h2>
               {g.items.map((i) => (
                 <details key={`${i.id}-${words.length > 0}`} id={i.id} className={own.item} open={words.length > 0 && count <= 4}>

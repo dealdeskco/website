@@ -18,7 +18,7 @@ export default function Rfp(): React.ReactElement {
     <Layout
       title={translate({id: 'rfp.meta.title2', message: 'RFPs, RFIs & grants'})}
       description={translate({id: 'rfp.meta.description2', message: 'Find contracts and grants that fit your company, draft the response from your past work, and get a reminder before each deadline.'})}>
-      <main className={s.navy}>
+      <main className={s.evergreen}>
         <header className={s.hero}>
           <div className={s.wrap}>
             <h1 className={s.h1}>

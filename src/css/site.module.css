@@ -1,7 +1,7 @@
-/* Shared by the public pages. A page picks its side with .berry or .navy; everything that takes a
+/* Shared by the public pages. A page picks its side with .berry or .evergreen; everything that takes a
    color takes --accent. */
 .berry { --accent: var(--ink-sig); --accent-deep: var(--ink-sig-deep); --accent-wash: var(--blush); }
-.navy { --accent: #16263d; --accent-deep: #0c1828; --accent-wash: var(--mist); }
+.evergreen { --accent: var(--evergreen); --accent-deep: var(--evergreen-deep); --accent-wash: var(--sage); }
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); }
 .narrow { max-width: 760px; margin: 0 auto; padding: 0 var(--gutter); }
@@ -21,9 +21,10 @@
 .h1 em { display: block; color: var(--accent); font-style: italic; }
 /* The home headline: one promise in each side's color. */
 .h1Three { font-size: clamp(2.05rem, 4.9vw, 3.75rem); line-height: 1.12; }
-.h1 .blue { color: #265582; }
+@media (max-width: 700px) { .h1Three { font-size: clamp(1.4rem, 7.6vw, 2.05rem); line-height: 1.16; } } /* three lines on a phone too */
+.h1 .green { color: var(--evergreen); }
 .close em { display: block; color: var(--ink-sig); }
-.navy .h1 em { color: #3d5f86; }
+.evergreen .h1 em { color: var(--evergreen); }
 .lede { font-size: clamp(1.12rem, 1.5vw, 1.27rem); line-height: 1.55; color: var(--ink-soft); max-width: 38em; margin: 0 auto; text-wrap: balance; }
 .lede + .lede { margin-top: 0.35rem; }
 .ledeInk { color: var(--ink); }

@@ -3,9 +3,9 @@
  *
  * TWO SIDES, ONE DESK (Maria's direction, December 2026). The site has two doors:
  *   berry  client work: quotes and proposals, for florists, muralists, contractors
- *   navy   contract opportunities: RFPs, RFIs and grants, for companies that bid
+ *   evergreen, with a thread of gold   contracts, RFPs, RFIs and grants, for companies that bid
  * Everything else is warm ivory and quiet. A page takes its side's color through --accent, set by
- * .berry or .navy in src/pages/site.module.css.
+ * .berry or .evergreen in src/pages/site.module.css.
  *
  * Written for people who do not think of themselves as software users: short sentences, one idea
  * per screen, and the working demos carry the explanation. Monospace is for code only, so it
@@ -42,7 +42,10 @@
   --ink-sig-deep: #812e47;
   --ink-sig-wash: #f3e4e7;
   --blush: #f2e3e6;
-  --mist: #e5ebef;
+  --sage: #e8eee3;
+  --evergreen: #24543f;
+  --evergreen-deep: #1a4030;
+  --gold: #ad8230;
   --accent: var(--ink-sig);
   --accent-deep: var(--ink-sig-deep);
   --accent-wash: var(--blush);
@@ -114,34 +117,47 @@ h1, h2, h3, h4 { font-family: var(--serif); letter-spacing: -0.014em; }
 /* ---- the desk pad ----
    On a wide screen the site is the sheet on a light bamboo desk: stitched edge, black corner pockets
    over the paper. The desk and stitching stay put; the corners belong to the sheet and scroll
-   with it. Smaller screens have no margin to spare and get the sheet alone. `clip`, not `hidden`,
+   with it. Smaller screens keep a narrow band of the desk,
+   with small corners. `clip`, not `hidden`,
    or the navbar stops sticking. */
-@media screen and (min-width: 1300px) {
-  :root { --pad-side: max(clamp(44px, 4vw, 80px), calc((100% - 1640px) / 2)); }
+@media screen {
+  :root { --pad-side: clamp(10px, 2.6vw, 30px); --desk-top: 62px; }
   html {
     background-color: var(--mat);
     /* Daylight from the top, over pale bamboo strips. */
     background-image: radial-gradient(110% 80% at 50% 0%, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0) 75%), url('/img/desk-bamboo.svg');
-    background-attachment: fixed;
   }
-  html::before {
-    content: ''; position: fixed; z-index: -1; pointer-events: none; inset: 14px;
-    border: 2px dashed var(--mat-stitch); border-radius: 12px;
+  body {
+    position: relative; height: auto; min-height: 100%; padding: var(--desk-top) 0 26px;
+    /* A phone or tablet has no margins to hold the cup and the plant, so they sit along the top edge. */
+    background: url('/img/desk-cappuccino.svg') left calc(var(--pad-side) + 4px) top 5px / 52px no-repeat, url('/img/desk-plant.svg') right -14px top -30px / 104px no-repeat;
   }
-  body { position: relative; height: auto; min-height: 100%; background: transparent; padding: 34px 0 50px; }
   body::after {
     content: ''; position: absolute; z-index: 250; pointer-events: none;
-    inset: 24px calc(var(--pad-side) - 10px) 40px;
-    border: 100px solid transparent; border-image: url('/img/desk-corners.svg') 100;
+    inset: calc(var(--desk-top) - 5px) calc(var(--pad-side) - 5px) 21px;
+    border: 42px solid transparent; border-image: url('/img/desk-corners.svg') 100;
   }
   #__docusaurus {
     margin: 0 var(--pad-side);
-    min-height: calc(100vh - 84px);
+    min-height: calc(100vh - 88px);
     background: var(--paper);
     border-radius: 4px;
     overflow: clip;
     box-shadow: 0 1px 2px rgba(92, 68, 28, 0.24), 0 14px 36px -8px rgba(92, 68, 28, 0.36);
   }
+}
+/* The open phone menu covers the desk, corners included. */
+body:has(.navbar-sidebar--show)::after { display: none; }
+@media screen and (min-width: 1300px) {
+  :root { --pad-side: max(clamp(44px, 4vw, 80px), calc((100% - 1640px) / 2)); --desk-top: 34px; }
+  html { background-attachment: fixed; }
+  html::before {
+    content: ''; position: fixed; z-index: -1; pointer-events: none; inset: 14px;
+    border: 2px dashed var(--mat-stitch); border-radius: 12px;
+  }
+  body { background: transparent; padding-bottom: 50px; }
+  body::after { inset: 24px calc(var(--pad-side) - 10px) 40px; border-width: 100px; }
+  #__docusaurus { min-height: calc(100vh - 84px); }
 }
 
 /* A cappuccino with the logo in its foam, a plant and a good pen: seen from above like the rest of the

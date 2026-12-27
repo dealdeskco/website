@@ -7,7 +7,7 @@ import s from '@site/src/css/site.module.css';
 const SIGNUP = 'https://app.dealdesk.studio/login?signup=1';
 
 /** Every page ends the way the product does: with a signature. */
-export default function Closing({title, note, signature = true}: {title: string; note: string; signature?: boolean}): React.ReactElement {
+export default function Closing({title, note, signature = true}: {title: React.ReactNode; note: string; signature?: boolean}): React.ReactElement {
   return (
     <section className={s.close}>
       <div className={`${s.wrap} ${signature ? s.closeGrid : ''}`}>

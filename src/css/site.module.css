@@ -19,6 +19,10 @@
   text-wrap: balance;
 }
 .h1 em { display: block; color: var(--accent); font-style: italic; }
+/* The home headline: one promise in each side's color. */
+.h1Three { font-size: clamp(2.05rem, 4.9vw, 3.75rem); line-height: 1.12; }
+.h1 .blue { color: #265582; }
+.close em { display: block; color: var(--ink-sig); }
 .navy .h1 em { color: #3d5f86; }
 .lede { font-size: clamp(1.12rem, 1.5vw, 1.27rem); line-height: 1.55; color: var(--ink-soft); max-width: 38em; margin: 0 auto; text-wrap: balance; }
 .lede + .lede { margin-top: 0.35rem; }

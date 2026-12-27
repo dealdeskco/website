@@ -15,7 +15,7 @@ const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
 // `es-ES` is Spain's, at /es-ES. They share most wording; where Spain differs it is said here.
 const ES_ES = LOCALE === 'es-ES';
 const ES = LOCALE === 'es' || ES_ES;
-const TAGLINE = ES ? 'Dos lados de su negocio. Un solo escritorio virtual.' : 'Two sides of your business. One virtual desk.';
+const TAGLINE = ES ? 'Simplifique el trabajo que tiene. Encuentre el trabajo que quiere.' : 'Simplify the work you have. Find the work you want.';
 const DESCRIPTION = ES_ES
   ? 'Convierta las notas de una llamada en un presupuesto firmado, o encuentre y responda a su próximo contrato. Deal Desk se ocupa del papeleo.'
   : ES

@@ -92,9 +92,6 @@
   "home.price.note": {
     "message": "Envíe tres negocios al mes sin costo. ¿Necesita más? Los planes empiezan en $9."
   },
-  "home.close.heading": {
-    "message": "Envíe la próxima el mismo día."
-  },
   "common.cta.talkToUs": {
     "message": "Hable con nosotros"
   },
@@ -1365,7 +1362,7 @@
     "message": "Buena opción"
   },
   "doors.quote.kind": {
-    "message": "Trabajo con clientes"
+    "message": "Administre su negocio"
   },
   "doors.quote.h": {
     "message": "Cotizaciones y propuestas"
@@ -1380,10 +1377,10 @@
     "message": "Empezar un borrador gratis"
   },
   "doors.bid.kind": {
-    "message": "Oportunidades"
+    "message": "Haga crecer su negocio"
   },
   "doors.bid.h": {
-    "message": "RFP, RFI y subvenciones"
+    "message": "Contratos y subvenciones"
   },
   "doors.bid.p": {
     "message": "Descubra oportunidades que encajan con su negocio. Use su trabajo anterior para redactar respuestas a solicitudes de propuestas (RFP) y RFI."
@@ -1392,7 +1389,7 @@
     "message": "Para empresas que licitan, desde un estudio de dos personas hasta un equipo completo de propuestas."
   },
   "doors.bid.cta": {
-    "message": "Explorar oportunidades de contratos"
+    "message": "Descubrir oportunidades"
   },
   "flow.stage.1": {
     "message": "Usted describe el trabajo"
@@ -1773,16 +1770,10 @@
     "message": "Responder a una solicitud de propuestas"
   },
   "home.h1.a": {
-    "message": "Dos lados de su negocio."
+    "message": "Deal Desk hace dos cosas."
   },
   "home.h1.b": {
-    "message": "Un solo escritorio virtual."
-  },
-  "home.lede.1": {
-    "message": "Administre el trabajo que tiene. Gane el trabajo que quiere."
-  },
-  "home.lede.2": {
-    "message": "Todo organizado. Más tiempo para lo que importa."
+    "message": "Simplifica el trabajo que tiene."
   },
   "home.trust.1.h": {
     "message": "Usted tiene la última palabra"
@@ -2033,13 +2024,79 @@
   "story.photo.painting": {
     "message": "Maria en una escalera, pintando la fachada de piedra de una casa"
   },
-  "home.meta.title3": {
-    "message": "Dos lados de su negocio. Un solo escritorio virtual."
-  },
   "doors.quote.p2": {
     "message": "Cree, envíe, firme y organice los documentos de sus clientes."
   },
   "doors.bid.p2": {
     "message": "Descubra oportunidades, redacte respuestas y controle los plazos."
+  },
+  "home.meta.title4": {
+    "message": "Simplifique el trabajo que tiene. Encuentre el trabajo que quiere."
+  },
+  "home.h1.c": {
+    "message": "Encuentra el trabajo que quiere."
+  },
+  "home.lede": {
+    "message": "Un escritorio virtual organizado para sus clientes, sus documentos y su próxima gran oportunidad."
+  },
+  "home.close.a": {
+    "message": "Un escritorio virtual. Todo organizado."
+  },
+  "home.close.b": {
+    "message": "Recupere su tiempo."
+  },
+  "doors.quote.from": {
+    "message": "De la conversación al acuerdo firmado."
+  },
+  "doors.bid.from": {
+    "message": "De encontrar la oportunidad a solicitarla."
+  },
+  "doors.quote.cta": {
+    "message": "Crear mi primer borrador"
+  },
+  "doors.quote.fine": {
+    "message": "Redactar es gratis. Sin tarjeta de crédito."
+  },
+  "doors.bid.fine": {
+    "message": "Su próxima oportunidad ya podría estar esperándole."
+  },
+  "doors.quote.do.1": {
+    "message": "Convierta conversaciones y notas en cotizaciones y propuestas profesionales."
+  },
+  "doors.quote.do.2": {
+    "message": "Personalice todo con su logotipo y sus colores."
+  },
+  "doors.quote.do.3": {
+    "message": "Agregue sus precios, descuentos, impuestos y condiciones de pago."
+  },
+  "doors.quote.do.4": {
+    "message": "Reciba firmas electrónicas desde cualquier dispositivo."
+  },
+  "doors.quote.do.5": {
+    "message": "Mantenga borradores y documentos firmados organizados por cliente."
+  },
+  "doors.quote.do.6": {
+    "message": "Cree documentos en inglés o en español."
+  },
+  "doors.bid.do.1": {
+    "message": "Descubra contratos del gobierno que encajan con su negocio."
+  },
+  "doors.bid.do.2": {
+    "message": "Reciba nuevas oportunidades directamente en su correo."
+  },
+  "doors.bid.do.3": {
+    "message": "Reciba ayuda con RFP, RFI y solicitudes de subvenciones."
+  },
+  "doors.bid.do.4": {
+    "message": "Convierta su trabajo anterior en respuestas que suenan a usted."
+  },
+  "doors.bid.do.5": {
+    "message": "Identifique los requisitos y la información que falta."
+  },
+  "doors.bid.do.6": {
+    "message": "Siga su avance y las próximas fechas límite."
+  },
+  "doors.bid.do.7": {
+    "message": "Reciba recordatorios automáticos antes de cada fecha límite."
   }
 }

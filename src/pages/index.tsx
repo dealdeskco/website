@@ -37,7 +37,7 @@ function Watch() {
 export default function Home(): React.ReactElement {
   return (
     <Layout
-      title={translate({id: 'home.meta.title3', message: 'Two sides of your business. One virtual desk.'})}
+      title={translate({id: 'home.meta.title4', message: 'Simplify the work you have. Find the work you want.'})}
       description={translate({
         id: 'home.meta.description2',
         message: 'Turn call notes into a signed quote, or find and answer your next contract. Deal Desk handles the paperwork so you can get back to the work.',
@@ -45,12 +45,12 @@ export default function Home(): React.ReactElement {
       <main className={s.berry}>
         <header className={s.hero}>
           <div className={s.wrap}>
-            <h1 className={s.h1}>
-              <Translate id="home.h1.a">Two sides of your business.</Translate>{' '}
-              <em><Translate id="home.h1.b">One virtual desk.</Translate></em>
+            <h1 className={`${s.h1} ${s.h1Three}`}>
+              <Translate id="home.h1.a">Deal Desk does two things.</Translate>{' '}
+              <em><Translate id="home.h1.b">Simplifies the work you have.</Translate></em>{' '}
+              <em className={s.blue}><Translate id="home.h1.c">Finds the work you want.</Translate></em>
             </h1>
-            <p className={`${s.lede} ${s.ledeInk}`}><Translate id="home.lede.1">Manage the work you have. Win the work you want.</Translate></p>
-            <p className={s.lede}><Translate id="home.lede.2">Everything organized. More time for what matters.</Translate></p>
+            <p className={`${s.lede} ${s.ledeInk}`}><Translate id="home.lede">One organized virtual desk for your clients, paperwork, and next big opportunity.</Translate></p>
           </div>
         </header>
         <div className={s.wrap}><Doors /></div>
@@ -90,7 +90,7 @@ export default function Home(): React.ReactElement {
         </section>
 
         <Closing
-          title={translate({id: 'home.close.heading', message: 'Send the next one the same day.'})}
+          title={<><Translate id="home.close.a">One virtual desk. Everything organized.</Translate> <em><Translate id="home.close.b">Your time, back.</Translate></em></>}
           note={translate({id: 'home.close.note2', message: 'Try it on the last job you quoted. No credit card.'})}
         />
       </main>

@@ -6,15 +6,22 @@
 .door h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.9rem, 3.1vw, 2.55rem); line-height: 1.1; margin: 0 0 0.9rem; }
 .door h2 a { color: var(--ink); text-decoration: none; }
 .door h2 a:hover { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.16em; }
-.p { font-size: 1.1rem; line-height: 1.55; color: var(--ink); max-width: 29em; margin: 0 0 0.7rem; }
-.who { font-size: 1rem; line-height: 1.5; color: var(--ink-soft); max-width: 31em; margin: 0 0 1.5rem; }
+.from { font-family: var(--serif); font-style: italic; font-size: 1.28rem; line-height: 1.35; color: var(--accent); margin: 0 0 1.2rem; }
+/* The checks draw themselves in, one after another. */
+.does { list-style: none; margin: 0 0 1.7rem; padding: 0; display: grid; gap: 0.62rem; }
+.does li { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 0.7rem; font-size: 1.08rem; line-height: 1.42; color: var(--ink); }
+.does svg { width: 20px; height: 20px; margin-top: 0.16em; }
+.does path { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 0.4s calc(0.35s + var(--i) * 0.16s) ease-out forwards; }
+.does li { text-wrap: pretty; }
+.fine { flex-basis: 100%; font-size: 0.98rem; line-height: 1.5; color: var(--ink-soft); }
+/* Keeps the two buttons level when one note wraps and the other does not. */
+@media (min-width: 861px) and (max-width: 1120px) { .fine { min-height: 3em; } }
 .act { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; margin-top: auto; }
 .go { background: var(--accent); color: #fff; font-weight: 600; font-size: 1.02rem; border-radius: 6px; padding: 0.8rem 1.4rem; text-decoration: none; }
 .go:hover { background: var(--accent-deep); color: #fff; text-decoration: none; }
-.more { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.35em; }
-.more:hover { color: var(--accent); text-decoration: underline; }
 
 /* ---- the scenes ---- */
+.stage { min-height: calc(218px + 2.2rem); }
 .scene { position: relative; height: 218px; margin-top: 2.2rem; }
 .note { position: absolute; left: 0; top: 26px; width: 47%; background: #fffdf6; padding: 1rem 1.1rem 1.4rem; font-family: var(--serif); font-style: italic; font-size: 1.1rem; line-height: 1.35; color: var(--ink); transform: rotate(-2.5deg); box-shadow: 0 6px 18px rgba(80, 30, 48, 0.12); animation: settle 0.6s ease-out both; }
 .paper { position: absolute; right: 0; top: 0; width: 49%; height: 250px; background: #fff; padding: 1rem 1.2rem; box-shadow: 0 8px 28px rgba(80, 30, 48, 0.14); animation: rise 0.7s 0.55s cubic-bezier(0.2, 0.8, 0.3, 1) both; }

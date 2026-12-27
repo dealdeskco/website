@@ -33,6 +33,7 @@ npm run serve      # serve the built output
 - **Questions and answers** are all in `src/data/faq.tsx`; pricing shows three of them.
 - **The bid sources and reminder days on `/rfp`** copy `bids/sources.mjs` and `reminders.mjs` in the
   application. Change them here when they change there.
+- **The desk** around the page on wide screens is `static/img/desk-*.svg`, placed in `src/css/custom.css`.
 - **The logo** is `static/img/logo.svg` (mark) and `dealdesk-lockup*.svg` (mark and name, outlined).
 - **Pricing is duplicated** from `plans.mjs` in the application repo, which is the billing source
   of truth. Nothing enforces agreement between them — if a price changes there, change it here.

@@ -27,8 +27,8 @@
      Three levels, so the page has depth without anything needing a shadow:
      the desk it lies on, the warm sheet, and the white panels of an actual document. */
   --desk: #faf9f4;
-  --mat: #8d5230;        /* the saddle brown desk pad, seen only on a wide screen */
-  --mat-stitch: rgba(236, 219, 184, 0.62);
+  --mat: #ecdcb9;        /* the light bamboo desk, seen only on a wide screen */
+  --mat-stitch: rgba(139, 104, 48, 0.42);
   --paper: #faf9f4;
   --panel: #ffffff;
   --field: #f3f1ea;
@@ -112,18 +112,16 @@ body {
 h1, h2, h3, h4 { font-family: var(--serif); letter-spacing: -0.014em; }
 
 /* ---- the desk pad ----
-   On a wide screen the site is the sheet in a saddle brown desk pad: stitched edge, black corner pockets
-   over the paper. The pad and stitching stay put; the corners belong to the sheet and scroll
+   On a wide screen the site is the sheet on a light bamboo desk: stitched edge, black corner pockets
+   over the paper. The desk and stitching stay put; the corners belong to the sheet and scroll
    with it. Smaller screens have no margin to spare and get the sheet alone. `clip`, not `hidden`,
    or the navbar stops sticking. */
 @media screen and (min-width: 1300px) {
   :root { --pad-side: max(clamp(44px, 4vw, 80px), calc((100% - 1640px) / 2)); }
   html {
     background-color: var(--mat);
-    /* Light falling from above, then the grain: long, low-contrast streaks, felt more than seen. */
-    background-image:
-      radial-gradient(120% 90% at 50% 0%, rgba(255, 255, 255, 0.07), rgba(0, 0, 0, 0.2)),
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='700'%3E%3Cfilter id='w' color-interpolation-filters='sRGB' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0016 .11' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .08 0 0 0 0 .03 .32 0 0 0 -.1'/%3E%3C/filter%3E%3Crect width='1400' height='700' filter='url(%23w)'/%3E%3C/svg%3E");
+    /* Daylight from the top, over pale bamboo strips. */
+    background-image: radial-gradient(110% 80% at 50% 0%, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0) 75%), url('/img/desk-bamboo.svg');
     background-attachment: fixed;
   }
   html::before {
@@ -142,8 +140,30 @@ h1, h2, h3, h4 { font-family: var(--serif); letter-spacing: -0.014em; }
     background: var(--paper);
     border-radius: 4px;
     overflow: clip;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 34px -6px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 1px 2px rgba(92, 68, 28, 0.24), 0 14px 36px -8px rgba(92, 68, 28, 0.36);
   }
+}
+
+/* A cappuccino with the logo in its foam, a plant and a good pen: seen from above like the rest of the
+   desk, and only once there is a margin wide enough to hold them clear of the page. */
+@media screen and (min-width: 1900px) {
+  html::after {
+    content: ''; position: fixed; z-index: -1; pointer-events: none; inset: 0;
+    background: no-repeat;
+    background-image: url('/img/desk-cappuccino.svg'), url('/img/desk-plant.svg'), url('/img/desk-pen.svg');
+    background-position: left 4px top 34px, right -88px top -58px, right 2px top 56%;
+    background-size: 106px, 188px, 104px;
+  }
+}
+@media screen and (min-width: 2200px) {
+  html::after { background-position: left 40px top 36px, right -40px top -46px, right 64px top 58%; background-size: 210px, 300px, 134px; }
+}
+@media screen and (min-width: 2400px) {
+  html::after { background-position: left 84px top 48px, right -40px top -46px, right 130px top 58%; background-size: 270px, 300px, 158px; }
+}
+/* On a short window the pen would lie under the plant. */
+@media screen and (min-width: 1900px) and (max-height: 820px) {
+  html::after { background-image: url('/img/desk-cappuccino.svg'), url('/img/desk-plant.svg'); }
 }
 
 /* Smaller corners where the menu reaches closer to them. */

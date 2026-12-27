@@ -60,7 +60,7 @@ export default function OurStory(): React.ReactElement {
               </p>
               <div className={`${s.actions} ${s.left}`}>
                 <Link className={s.quiet} to="/quotes"><Translate id="doors.quote.h">Quotes & proposals</Translate></Link>
-                <Link className={s.quiet} to="/rfp"><Translate id="doors.bid.h">RFPs, RFIs & grants</Translate></Link>
+                <Link className={s.quiet} to="/rfp"><Translate id="doors.bid.h">Contracts & grants</Translate></Link>
               </div>
             </div>
           </div>

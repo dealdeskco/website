@@ -1,6 +1,7 @@
 import React, {useState} from 'react';
 import Link from '@docusaurus/Link';
 import Translate, {translate} from '@docusaurus/Translate';
+import useInView from '@site/src/components/useInView';
 import styles from './styles.module.css';
 
 const SIGNUP = 'https://app.dealdesk.studio/login?signup=1';
@@ -46,35 +47,71 @@ function BidScene() {
   );
 }
 
+/** What each side does, as a checklist. Only things the application does today: it has no Venmo or
+ *  Zelle option and no deposit field, so neither is promised here. */
+const QUOTE_DOES = [
+  translate({id: 'doors.quote.do.1', message: 'Turn conversations and notes into professional quotes and proposals.'}),
+  translate({id: 'doors.quote.do.2', message: 'Personalize everything with your logo and colors.'}),
+  translate({id: 'doors.quote.do.3', message: 'Add your prices, discounts, taxes and payment terms.'}),
+  translate({id: 'doors.quote.do.4', message: 'Collect electronic signatures from any device.'}),
+  translate({id: 'doors.quote.do.5', message: 'Keep drafts and signed documents organized by client.'}),
+  translate({id: 'doors.quote.do.6', message: 'Create documents in English or Spanish.'}),
+];
+const BID_DOES = [
+  translate({id: 'doors.bid.do.1', message: 'Discover government contracts that match your business.'}),
+  translate({id: 'doors.bid.do.2', message: 'Receive new opportunities directly in your inbox.'}),
+  translate({id: 'doors.bid.do.3', message: 'Get help with RFPs, RFIs and grant applications.'}),
+  translate({id: 'doors.bid.do.4', message: 'Turn your past work into responses that sound like you.'}),
+  translate({id: 'doors.bid.do.5', message: 'Identify requirements and missing information.'}),
+  translate({id: 'doors.bid.do.6', message: 'Track your progress and upcoming deadlines.'}),
+  translate({id: 'doors.bid.do.7', message: 'Get automatic reminders before submissions are due.'}),
+];
+
+function Checklist({items}: {items: string[]}) {
+  return (
+    <ul className={styles.does}>
+      {items.map((x, i) => (
+        <li key={x} style={{'--i': i} as React.CSSProperties}>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path pathLength={1} d="M3.5 10.5l4.2 4.4L16.5 5.5" /></svg>
+          {x}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** Holds a scene's space and starts it when it is reached. */
+function Stage({children}: {children: React.ReactNode}) {
+  const [ref, seen] = useInView<HTMLDivElement>();
+  return <div ref={ref} className={styles.stage}>{seen && children}</div>;
+}
+
 export default function Doors(): React.ReactElement {
   const [quote, setQuote] = useState(0);
   const [bid, setBid] = useState(0);
   return (
     <div className={styles.doors}>
       <section className={`${styles.door} ${styles.berry}`} onMouseEnter={() => setQuote((n) => n + 1)}>
-        <p className={styles.kind}><Translate id="doors.quote.kind">Client work</Translate></p>
+        <p className={styles.kind}><Translate id="doors.quote.kind">Manage your business</Translate></p>
         <h2><Link to="/quotes"><Translate id="doors.quote.h">Quotes & proposals</Translate></Link></h2>
-        <p className={styles.p}>
-          <Translate id="doors.quote.p2">Create, send, sign and organize your client paperwork.</Translate>
-        </p>
-        <p className={styles.who}><Translate id="doors.quote.who">For florists, muralists, contractors and anyone who quotes a job.</Translate></p>
+        <p className={styles.from}><Translate id="doors.quote.from">From conversation to signed agreement.</Translate></p>
+        <Checklist items={QUOTE_DOES} />
         <div className={styles.act}>
-          <Link className={styles.go} to={SIGNUP}><Translate id="site.cta.draft">Start a free draft</Translate></Link>
-          <Link className={styles.more} to="/quotes"><Translate id="common.cta.seeHowItWorks">See how it works</Translate></Link>
+          <Link className={styles.go} to={SIGNUP}><Translate id="doors.quote.cta">Create my first draft</Translate></Link>
+          <span className={styles.fine}><Translate id="doors.quote.fine">Free to draft. No credit card required.</Translate></span>
         </div>
-        <QuoteScene key={quote} />
+        <Stage><QuoteScene key={quote} /></Stage>
       </section>
       <section className={`${styles.door} ${styles.navy}`} onMouseEnter={() => setBid((n) => n + 1)}>
-        <p className={styles.kind}><Translate id="doors.bid.kind">Opportunities</Translate></p>
-        <h2><Link to="/rfp"><Translate id="doors.bid.h">RFPs, RFIs & grants</Translate></Link></h2>
-        <p className={styles.p}>
-          <Translate id="doors.bid.p2">Discover opportunities, draft responses and track deadlines.</Translate>
-        </p>
-        <p className={styles.who}><Translate id="doors.bid.who">For companies that bid, from a two-person studio to a full proposal team.</Translate></p>
+        <p className={styles.kind}><Translate id="doors.bid.kind">Grow your business</Translate></p>
+        <h2><Link to="/rfp"><Translate id="doors.bid.h">Contracts & grants</Translate></Link></h2>
+        <p className={styles.from}><Translate id="doors.bid.from">From finding opportunities to applying.</Translate></p>
+        <Checklist items={BID_DOES} />
         <div className={styles.act}>
-          <Link className={styles.go} to="/rfp"><Translate id="doors.bid.cta">Explore contract opportunities</Translate></Link>
+          <Link className={styles.go} to="/rfp"><Translate id="doors.bid.cta">Discover opportunities</Translate></Link>
+          <span className={styles.fine}><Translate id="doors.bid.fine">Your next opportunity could already be waiting.</Translate></span>
         </div>
-        <BidScene key={bid} />
+        <Stage><BidScene key={bid} /></Stage>
       </section>
     </div>
   );

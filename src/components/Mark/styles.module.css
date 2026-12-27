@@ -1,0 +1,6 @@
+.mark { width: min(300px, 70vw); }
+.mark svg { width: 100%; display: block; }
+.mark path { transition: transform 0.9s cubic-bezier(0.3, 0.9, 0.3, 1); }
+.stem { fill: #16263d; transform: translateX(-12px); }
+.bowl { fill: #9b3b57; transform: translateX(12px); }
+.mark[data-closed='true'] path { transform: none; }

@@ -23,10 +23,18 @@ npm run serve      # serve the built output
 
 ## Conventions worth knowing
 
-- **Brand constants live in `src/css/custom.css`** and are copied verbatim from the application's
-  palette, so the site and the product do not drift apart. Change them in both places or neither.
-- **`src/pages/index.module.css` is shared** by the landing page and `how-it-works`, so the two
-  cannot diverge visually.
+- **Two sides, one desk.** Berry is client work (`/quotes`), navy is contracts and grants (`/rfp`).
+  A page picks its side with `.berry` or `.navy` from `src/css/site.module.css`, and everything on it
+  takes `--accent`. The palette and type are in `src/css/custom.css`; the application has not taken
+  this look yet.
+- **Write for someone who does not think of themselves as a software user.** Short sentences, no
+  jargon, and let the demos in `src/components/` explain. Developer detail belongs in `/developers`.
+- **`/our-story` photos** go in `static/img/our-story/` and are listed in `src/data/founder.ts`.
+- **Questions and answers** are all in `src/data/faq.tsx`; pricing shows three of them.
+- **The bid sources and reminder days on `/rfp`** copy `bids/sources.mjs` and `reminders.mjs` in the
+  application. Change them here when they change there.
+- **The desk** around the page on wide screens is `static/img/desk-*.svg`, placed in `src/css/custom.css`.
+- **The logo** is `static/img/logo.svg` (mark) and `dealdesk-lockup*.svg` (mark and name, outlined).
 - **Pricing is duplicated** from `plans.mjs` in the application repo, which is the billing source
   of truth. Nothing enforces agreement between them — if a price changes there, change it here.
 - **The developer docs (`developers/`, served at `/docs/developers`) are checked against the API.**

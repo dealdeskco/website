@@ -35,13 +35,13 @@
   padding: 12px;
   text-align: center;
 }
-.dropText { font-size: 0.86rem; color: var(--ink-faint); }
+.dropText { font-size: 0.99rem; color: var(--ink-faint); }
 .file {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-family: var(--mono);
-  font-size: 0.8rem;
+  font-size: 0.92rem;
   color: var(--ink);
   background: var(--paper);
   border: 1px solid var(--rule);
@@ -58,13 +58,13 @@
   align-items: center;
   gap: 6px;
   font-family: var(--mono);
-  font-size: 0.78rem;
+  font-size: 0.90rem;
   color: var(--ink-faint);
   min-width: 0;
 }
 .draftAll {
   flex: none;
-  font-size: 0.8rem;
+  font-size: 0.92rem;
   font-weight: 600;
   color: var(--ink);
   border: 1px solid var(--rule);
@@ -74,18 +74,11 @@
   transition: border-color 0.2s ease, background 0.2s ease;
 }
 .draftAll[data-pressed='true'] { border-color: var(--ink); background: var(--field); }
-.docTitle {
-  margin-top: 10px;
-  font-size: clamp(1.02rem, 2.4vw, 1.18rem);
-  font-weight: 800;
-  letter-spacing: -0.024em;
-  color: var(--ink);
-  line-height: 1.2;
-}
-.docSub { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-faint); margin-top: 2px; }
+.docTitle { font-family: var(--serif); font-size: 1.6rem; line-height: 1.2; color: var(--ink); }
+.docSub { font-family: var(--mono); font-size: 0.85rem; color: var(--ink-faint); margin-top: 2px; }
 .headLine {
   margin-top: 9px;
-  font-size: 0.82rem;
+  font-size: 0.94rem;
   line-height: 1.45;
   color: var(--ink-soft);
 }
@@ -100,7 +93,7 @@
 }
 .cols {
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.82rem;
   color: var(--ink-faint);
   padding: 7px 0 6px;
   border-top: 2px solid var(--rule-firm);
@@ -111,24 +104,24 @@
 .row { padding: 9px 0; border-bottom: 1px solid var(--rule); align-items: start; }
 .row[data-on='false'] { transform: translateY(4px); }
 .row[data-on='true'] { transform: none; }
-.ref { font-family: var(--mono); font-size: 0.8rem; color: var(--ink); line-height: 1.4; }
-.req { display: block; font-size: 0.66rem; font-weight: 600; color: var(--ink-sig); margin-top: 3px; }
+.ref { font-family: var(--mono); font-size: 0.92rem; color: var(--ink); line-height: 1.4; }
+.req { display: block; font-size: 0.82rem; font-weight: 600; color: var(--ink-sig); margin-top: 3px; }
 .body { min-width: 0; }
-.reqText { font-size: 0.86rem; line-height: 1.4; color: var(--ink); }
-.scored { font-size: 0.74rem; line-height: 1.4; color: var(--ink-soft); margin-top: 3px; }
+.reqText { font-size: 0.99rem; line-height: 1.4; color: var(--ink); }
+.scored { font-size: 0.85rem; line-height: 1.4; color: var(--ink-soft); margin-top: 3px; }
 .draft {
-  font-size: 0.78rem;
+  font-size: 0.90rem;
   line-height: 1.45;
   color: var(--ink-soft);
   margin-top: 5px;
   padding-left: 9px;
   border-left: 2px solid var(--rule);
 }
-.cite { font-family: var(--mono); font-size: 0.7rem; color: var(--ink-faint); white-space: nowrap; }
+.cite { font-family: var(--mono); font-size: 0.82rem; color: var(--ink-faint); white-space: nowrap; }
 /* Marginalia in review ink, as the app sets them. */
 .margin {
   margin-top: 6px;
-  font-size: 0.76rem;
+  font-size: 0.87rem;
   line-height: 1.4;
   color: var(--ink-sig);
   padding-left: 9px;
@@ -137,7 +130,7 @@
 .margin b { font-weight: 650; }
 .status {
   text-align: right;
-  font-size: 0.78rem;
+  font-size: 0.90rem;
   font-weight: 600;
   line-height: 1.4;
   transition: color 0.3s ease, opacity 0.3s ease;
@@ -150,7 +143,7 @@
 /* ---- bottom ---- */
 .bottom { margin-top: 12px; align-items: start; }
 .prompt {
-  font-size: 0.84rem;
+  font-size: 0.97rem;
   font-weight: 600;
   color: var(--ink);
   padding: 8px 0;
@@ -158,8 +151,8 @@
   justify-self: start;
 }
 .question { background: var(--field); border: 1px solid var(--rule); padding: 11px 12px 12px; }
-.qLabel { font-size: 0.74rem; font-weight: 650; color: var(--ink-faint); }
-.qText { font-size: 0.84rem; line-height: 1.45; color: var(--ink); margin-top: 3px; }
+.qLabel { font-size: 0.85rem; font-weight: 650; color: var(--ink-faint); }
+.qText { font-size: 0.97rem; line-height: 1.45; color: var(--ink); margin-top: 3px; }
 .qRow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; align-items: flex-start; }
 .input {
   flex: 1 1 14rem;
@@ -167,7 +160,7 @@
   background: var(--panel);
   border: 1px solid var(--rule);
   padding: 6px 9px;
-  font-size: 0.82rem;
+  font-size: 0.94rem;
   line-height: 1.4;
   color: var(--ink);
   /* Two lines reserved: the answer wraps on a phone, and the box must not grow as it is typed. */
@@ -188,7 +181,7 @@
 @keyframes blink { 50% { opacity: 0; } }
 .save {
   flex: none;
-  font-size: 0.8rem;
+  font-size: 0.92rem;
   font-weight: 600;
   color: var(--on-sig);
   background: var(--ink-sig);
@@ -210,10 +203,10 @@
   gap: 8px 14px;
   padding-top: 2px;
 }
-.count { font-size: 0.86rem; font-weight: 650; color: var(--ok); }
+.count { font-size: 0.99rem; font-weight: 650; color: var(--ok); }
 .exports { display: flex; flex-wrap: wrap; gap: 8px; }
 .export {
-  font-size: 0.78rem;
+  font-size: 0.90rem;
   font-weight: 600;
   color: var(--ink);
   border: 1px solid var(--rule);
@@ -229,13 +222,13 @@
   align-items: center;
   gap: 1rem;
   margin-top: 10px;
-  font-size: 0.86rem;
+  font-size: 0.99rem;
   color: var(--ink-faint);
 }
 .replay {
   flex: none;
   font: inherit;
-  font-size: 0.86rem;
+  font-size: 0.99rem;
   font-weight: 600;
   color: var(--ink);
   background: transparent;

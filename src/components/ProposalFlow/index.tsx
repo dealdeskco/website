@@ -8,9 +8,8 @@ import styles from './styles.module.css';
  * RfpMatrix and AgentSession, built the same way: code rather than a video, so it follows the
  * theme, stays sharp and translates.
  *
- * It is the home page's own example -- Maya Torres of Harbor & Vine Weddings, DD-2026-0042,
- * $18,000 + $6,400 less the 10% first-year discount = $21,960, sealed as 8H0dmfuGIn1Q -- and the
- * document strings reuse the home page's translation ids, so the two can never disagree. The
+ * The example is Maya Torres of Harbor & Vine Weddings, DD-2026-0042,
+ * $18,000 + $6,400 less the 10% discount = $21,960, sealed as 8H0dmfuGIn1Q. The
  * notes are the app's own notes placeholder, with the figures the proposal then carries.
  *
  * Layout never moves: every state is rendered from the first frame and only fades in; the notes
@@ -134,10 +133,10 @@ export default function ProposalFlow(): React.ReactElement {
   const done = step >= LAST;
   // The four stages, as the page names them, and the time the page claims for each.
   const STAGES = [
-    {t: translate({id: 'home.flow.1.t', message: 'Capture'}), col: translate({id: 'howItWorks.stage.1.col', message: 'about a minute'}), at: 2},
-    {t: translate({id: 'home.flow.2.t', message: 'Generate'}), col: translate({id: 'howItWorks.stage.2.col', message: 'a few minutes'}), at: 8},
-    {t: translate({id: 'home.flow.3.t', message: 'Send & sign'}), col: translate({id: 'howItWorks.stage.3.col', message: 'same visit'}), at: 10},
-    {t: translate({id: 'home.flow.4.t', message: 'Seal'}), col: translate({id: 'howItWorks.stage.4.col', message: 'permanent'}), at: 11},
+    {t: translate({id: 'flow.stage.1', message: 'You describe the job'}), col: translate({id: 'howItWorks.stage.1.col', message: 'about a minute'}), at: 2},
+    {t: translate({id: 'flow.stage.2', message: 'Your quote is written'}), col: translate({id: 'howItWorks.stage.2.col', message: 'a few minutes'}), at: 8},
+    {t: translate({id: 'flow.stage.3', message: 'Your customer signs'}), col: translate({id: 'howItWorks.stage.3.col', message: 'same visit'}), at: 10},
+    {t: translate({id: 'flow.stage.4', message: 'It’s locked and saved'}), col: translate({id: 'flow.stage.4.col', message: 'for good'}), at: 11},
   ];
   const current = STAGES.findIndex((s) => step < s.at);
 
@@ -148,9 +147,9 @@ export default function ProposalFlow(): React.ReactElement {
         className={styles.stage}
         role="img"
         aria-label={translate({
-          id: 'flow.aria',
+          id: 'flow.aria2',
           message:
-            'Notes from a site visit with Maya Torres of Harbor & Vine Weddings become a proposal: design and installation, phase 1, $18,000; irrigation and lighting, $6,400; a 10% first-year discount of $2,440; total $21,960. Maya Torres signs it, and the PDF is sealed with verification id 8H0dmfuGIn1Q.',
+            'Notes from a site visit with Maya Torres of Harbor & Vine Weddings become a proposal: design and installation, phase 1, $18,000; irrigation and lighting, $6,400; a 10% discount of $2,440 for signing this month; total $21,960. Maya Torres signs it, and the PDF is sealed with verification id 8H0dmfuGIn1Q.',
         })}>
         <div className={styles.grid} aria-hidden="true">
           {/* ---- the notes, and the stages they go through ---- */}
@@ -192,7 +191,7 @@ export default function ProposalFlow(): React.ReactElement {
             </ol>
           </div>
 
-          {/* ---- the proposal, as the home page shows it ---- */}
+          {/* ---- the proposal ---- */}
           <div className={styles.sheet} data-on={on(3)}>
             <div className={styles.docTop}>
               <span>Harbor &amp; Vine Weddings</span>
@@ -202,7 +201,7 @@ export default function ProposalFlow(): React.ReactElement {
               <div className={styles.docHead}>
                 <div>
                   <div className={styles.docMark} />
-                  <div className={styles.docTitle}>{translate({id: 'home.doc.title', message: 'PROPOSAL'})}</div>
+                  <div className={styles.docTitle}>{translate({id: 'flow.doc.title', message: 'Proposal'})}</div>
                 </div>
                 <div className={styles.docMeta}>
                   <div>{translate({id: 'home.doc.date', message: 'Date'})}<b>{translate({id: 'home.doc.dateValue', message: 'Oct 7, 2026'})}</b></div>
@@ -221,11 +220,11 @@ export default function ProposalFlow(): React.ReactElement {
                   <dd>{translate({id: 'flow.doc.scopeValue', message: 'Courtyard and ceremony-lawn redesign, phase one: design, installation, irrigation and path lighting.'})}</dd>
                 </div>
               </dl>
-              <div className={styles.docLabel} data-on={on(5)}>{translate({id: 'home.doc.commercialTerms', message: 'Commercial terms'})}</div>
+              <div className={styles.docLabel} data-on={on(5)}>{translate({id: 'flow.doc.price', message: 'Price'})}</div>
               <table className={styles.items}>
                 <tbody>
                   <tr data-on={on(5)}>
-                    <td>{translate({id: 'home.doc.line1', message: 'Design & installation — Phase 1'})}</td>
+                    <td>{translate({id: 'flow.doc.line1', message: 'Design and installation, phase one'})}</td>
                     <td>$18,000</td>
                   </tr>
                   <tr data-on={on(6)}>
@@ -233,7 +232,7 @@ export default function ProposalFlow(): React.ReactElement {
                     <td>$6,400</td>
                   </tr>
                   <tr className={styles.off} data-on={on(7)}>
-                    <td>{translate({id: 'home.doc.discount', message: 'First-year discount (10%)'})}</td>
+                    <td>{translate({id: 'flow.doc.discount', message: 'Discount for signing this month (10%)'})}</td>
                     <td>−$2,440</td>
                   </tr>
                   <tr className={styles.sum} data-on={on(8)}>
@@ -243,7 +242,7 @@ export default function ProposalFlow(): React.ReactElement {
                 </tbody>
               </table>
               <div className={styles.docLabel} data-on={on(8)} style={{marginTop: '14px'}}>
-                {translate({id: 'home.doc.acceptance', message: 'Acceptance'})}
+                {translate({id: 'flow.doc.signature', message: 'Signature'})}
               </div>
               <div className={styles.sign} data-on={on(8)}>
                 <div>
@@ -255,14 +254,14 @@ export default function ProposalFlow(): React.ReactElement {
                   <small>Maya Torres, {translate({id: 'home.doc.owner', message: 'Owner'})}</small>
                 </div>
                 <div className={styles.signedCell} data-on={on(10)}>
-                  <span className={styles.stamp}>{translate({id: 'home.doc.signed', message: 'SIGNED'})}</span>
+                  <span className={styles.stamp}>{translate({id: 'flow.doc.signed', message: 'Signed'})}</span>
                   <small>{translate({id: 'home.doc.dateValue', message: 'Oct 7, 2026'})}</small>
                 </div>
               </div>
               <div className={styles.sealed} data-on={on(11)}>
                 <span className={styles.sealLine}>
                   <span className={styles.sealDot} />
-                  {translate({id: 'home.doc.sealed', message: 'Sealed · verify'})} 8H0dmfuGIn1Q
+                  {translate({id: 'flow.doc.sealed', message: 'Sealed. Check a copy with code'})} 8H0dmfuGIn1Q
                 </span>
                 <span className={styles.pdf}>
                   <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5.5L13 5v9a.5.5 0 01-.5.5h-8.5A.5.5 0 013.5 14V2a.5.5 0 01.5-.5zM9.5 1.5V5H13" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" /></svg>

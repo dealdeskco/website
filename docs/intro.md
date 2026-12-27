@@ -57,5 +57,5 @@ file's SHA-256 in their browser and compares it with the sealed value. Any chang
 ## What to read next
 
 - [Pricing and what counts as a send](/pricing)
-- [How it works, step by step](/how-it-works)
+- [How it works, step by step](/quotes)
 - [Use Deal Desk with your AI agent](./ai-agents.md)

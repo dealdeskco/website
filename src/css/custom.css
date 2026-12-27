@@ -1,76 +1,63 @@
 /**
  * Deal Desk Studio.
  *
- * CONCEPT: the site is shaped like the document the product makes.
+ * TWO SIDES, ONE DESK (Maria's direction, December 2026). The site has two doors:
+ *   berry  client work: quotes and proposals, for florists, muralists, contractors
+ *   navy   contract opportunities: RFPs, RFIs and grants, for companies that bid
+ * Everything else is warm ivory and quiet. A page takes its side's color through --accent, set by
+ * .berry or .navy in src/pages/site.module.css.
  *
- * Deal Desk turns a conversation into a proposal — a ruled page with line items, right-aligned
- * figures, a total and a signature block. So the page uses the same devices: rules that are
- * actually table rows, figures that are actually tabular, a signature line that is actually a
- * signature line. The structure encodes the content instead of decorating it.
+ * Written for people who do not think of themselves as software users: short sentences, one idea
+ * per screen, and the working demos carry the explanation. Monospace is for code only, so it
+ * appears in the developer pages (--code) and nowhere else (--mono is the text face).
  *
- * What that rules OUT, deliberately:
- *   - Content chopped into identical rounded cards with one shadow under each. Features here are
- *     LINE ITEMS in a ruled table, because that is what this product produces.
- *   - Tracked-out all-caps eyebrows above every heading. A document has a masthead, not a label
- *     on each paragraph.
- *   - Monospace as a decorative texture on every label. Mono IS used, but only for document
- *     METADATA -- document numbers, dates, hashes, plan codes -- where a real proposal would set
- *     it that way and where tabular alignment matters. Three voices, each with a job:
- *       Archivo 700-800  display, the brand
- *       Archivo 400-600  text and UI, usability
- *       IBM Plex Mono    proposal metadata
- *   - One word of a headline tinted. The headline is one voice.
- *   - Hover lift on every card, and entrance animations per section. There is exactly one piece
- *     of motion on the page: the signature drawing itself, once.
- *
- * Palette is taken from the application so the site and the product are visibly one thing.
+ *   Newsreader   headlines, names, totals
+ *   Figtree      everything you read or press
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400..700;1,400..700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap');
 
 :root {
   /* ---- ink ---- */
-  --ink: #0b1f3a;        /* document ink */
-  --ink-soft: #53657a;   /* slate: secondary text */
-  --ink-faint: #8192a3;  /* metadata */
+  --ink: #16263d;        /* document ink */
+  --ink-soft: #4d5b6d;   /* slate: secondary text */
+  --ink-faint: #6b7686;  /* metadata */
 
   /* ---- paper ----
      Three levels, so the page has depth without anything needing a shadow:
      the desk it lies on, the warm sheet, and the white panels of an actual document. */
-  --desk: #eeeae2;
-  --paper: #faf8f4;
+  --desk: #faf9f4;
+  --mat: #ecdcb9;        /* the light bamboo desk, seen only on a wide screen */
+  --mat-stitch: rgba(139, 104, 48, 0.42);
+  --paper: #faf9f4;
   --panel: #ffffff;
-  --field: #f3f0ea;
-  --recess: #f6f3ed;   /* a surface lying behind the paper, never on top of it */
-  --rule: #d8dee5;
-  --rule-firm: #0b1f3a;
+  --field: #f3f1ea;
+  --recess: #f3f1ea;   /* a surface lying behind the paper, never on top of it */
+  --rule: #dfdcd3;
+  --rule-firm: #16263d;
 
-  /* ---- signature ink ----
-     ★ The accent is not a brand colour looking for somewhere to sit. It is the colour of a
-     signature, a stamp, an approval — so it appears on ACTIONS and on COMPLETED-DOCUMENT
-     ideas and almost nowhere else: the primary control, the word "signed", signature lines,
-     ticks, SIGNED marks, the step numbers of the process that ends in a signature.
-     Teal was dropped for exactly this reason: it meant nothing here, and navy+teal+grotesque
-     is the house style of every generated B2B page. */
-  /* Signature ink. Rose, not orange: carmine and madder are what red document ink actually
-     was -- ledger rules, legal marginalia, the stamp -- so the colour is closer to the thing
-     it is pretending to be. It also clears both jobs the accent has to do, which neither the
-     app's coral nor the vermilion did: 4.95:1 as text on the paper, 5.25:1 under a white
-     label. (Coral is 2.64:1 as text, so it could never carry the word "signed document";
-     the vermilion was 4.43:1, a hair under the 4.5 minimum.) */
-  --ink-sig: #c1395a;
-  --ink-sig-deep: #a52c49;
-  --ink-sig-wash: #fbeef1;
-  /* The label that sits ON the accent. It is not always white -- see the dark theme. */
+  /* ---- the two sides ----
+     Berry is also the color of ink on a finished document: signatures, and marks in a margin. */
+  --ink-sig: #9b3b57;
+  --ink-sig-deep: #812e47;
+  --ink-sig-wash: #f3e4e7;
+  --blush: #f2e3e6;
+  --mist: #e5ebef;
+  --accent: var(--ink-sig);
+  --accent-deep: var(--ink-sig-deep);
+  --accent-wash: var(--blush);
+  /* The label that sits ON the accent. */
   --on-sig: #ffffff;
-  --slab: #0b1f3a;       /* an inverted block: dark in both themes */
+  --slab: #16263d;       /* an inverted block: dark ground, light text */
   --on-slab: #ffffff;
 
   --ok: #15704a;
   --ok-wash: #e7f3ec;
 
-  --sans: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --serif: 'Newsreader', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+  --sans: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --code: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --mono: var(--sans);
 
   --measure: 62ch;
   --gutter: clamp(20px, 5vw, 56px);
@@ -79,22 +66,22 @@
   /* Infima's primary drives everything the theme renders rather than the pages do -- blog
      titles, doc links, sidebar active states, tags. It was still the old vermilion, which is
      why those surfaces stayed orange after the accent moved to rose. */
-  --ifm-color-primary: #a52c49;
-  --ifm-color-primary-dark: #942842;
-  --ifm-color-primary-darker: #8b263e;
-  --ifm-color-primary-darkest: #731f33;
-  --ifm-color-primary-light: #b63050;
-  --ifm-color-primary-lighter: #c1395a;
-  --ifm-color-primary-lightest: #cf5172;
+  --ifm-color-primary: #9b3b57;
+  --ifm-color-primary-dark: #8c354e;
+  --ifm-color-primary-darker: #84324a;
+  --ifm-color-primary-darkest: #6d293d;
+  --ifm-color-primary-light: #aa4160;
+  --ifm-color-primary-lighter: #b24464;
+  --ifm-color-primary-lightest: #c05c79;
 
   --ifm-font-family-base: var(--sans);
-  --ifm-font-family-monospace: var(--mono);
-  --ifm-heading-font-weight: 700;
+  --ifm-font-family-monospace: var(--code);
+  --ifm-heading-font-weight: 500;
   --ifm-heading-color: var(--ink);
-  --ifm-font-color-base: #3c4f63;
+  --ifm-font-color-base: #3f4d5f;
   --ifm-background-color: var(--paper);
 
-  --ifm-navbar-height: 62px;
+  --ifm-navbar-height: 76px;
   --ifm-navbar-background-color: var(--paper);
   --ifm-navbar-shadow: none;
   --ifm-footer-background-color: var(--paper);
@@ -105,79 +92,14 @@
      the only exception because it is a picture of a document, not text to read. */
   --ifm-font-size-base: 106.25%;
   --ifm-code-font-size: 92%;
-  --ifm-global-radius: 4px;
+  --ifm-global-radius: 6px;
   --docusaurus-highlighted-code-line-bg: rgba(227, 74, 47, 0.1);
-}
-
-[data-theme='dark'] {
-  --ink: #eef2f6;
-  --ink-soft: #a8b9c9;
-  --ink-faint: #74879a;
-  --desk: #060e18;
-  --paper: #0d1c2b;
-  --panel: #122536;
-  --field: #122536;
-  --recess: #0a1724;
-  --rule: #223548;
-  --rule-firm: #d4dde6;
-
-  /* A dark ground needs a lighter accent to stay readable as text, and a lighter accent
-     cannot also carry a white label -- the old dark CTA was 3.22:1, which is why the label
-     is ink here. One colour, both jobs: 4.76:1 as text on the dark paper, 4.56:1 under an
-     ink label. */
-  --ink-sig: #e2566f;
-  --ink-sig-deep: #f2708a;
-  --ink-sig-wash: rgba(226, 86, 111, 0.15);
-  --on-sig: #0b1f3a;
-  --slab: #122536;
-  --on-slab: #eef2f6;
-
-  --ok: #69c998;
-  --ok-wash: rgba(21, 112, 74, 0.2);
-
-  --ifm-color-primary: #e2566f;
-  --ifm-color-primary-dark: #dc3d5a;
-  --ifm-color-primary-darker: #d53351;
-  --ifm-color-primary-darkest: #b02a43;
-  --ifm-color-primary-light: #e86f84;
-  --ifm-color-primary-lighter: #eb7c8f;
-  --ifm-color-primary-lightest: #f3a7b4;
-
-  --ifm-background-color: var(--paper);
-  --ifm-background-surface-color: var(--panel);
-  --ifm-heading-color: #eef2f6;
-  --ifm-font-color-base: #b8c8d6;
-  --ifm-navbar-background-color: var(--paper);
-  --ifm-footer-background-color: var(--paper);
 }
 
 html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
 
-/* ---- desk and paper ----
-   Pure white edge to edge read as bland because nothing was an object. The page ground is now
-   a desk surface and the content is ONE sheet of paper resting on it — which is also the thing
-   the product makes. Deliberately a single sheet: giving every section its own panel would be
-   the card kit again under another name. */
-/* The desk must be on HTML, not only on body. Docusaurus paints
-   `html { background: var(--ifm-background-color) }`, and body's box is one viewport tall while
-   the content runs several — so a desk set only on body painted the first screen and everything
-   below fell through to html's paper. That is exactly where the tone changed. */
 html,
-body { background: var(--desk); }
-.main-wrapper {
-  background: var(--paper);
-  border-left: 1px solid var(--rule);
-  border-right: 1px solid var(--rule);
-  box-shadow: 0 1px 30px rgba(32, 24, 16, 0.07);
-  max-width: 1320px;
-  width: 100%;
-  margin: 0 auto;
-}
-/* At narrow widths the sheet fills the window, so its side edges would be hairlines against
-   nothing. Drop them and let the paper run to the edge. */
-@media (max-width: 1340px) {
-  .main-wrapper { border-left: 0; border-right: 0; box-shadow: none; }
-}
+body { background: var(--paper); }
 
 body {
   font-family: var(--sans);
@@ -187,31 +109,90 @@ body {
   font-feature-settings: 'tnum' 1;
 }
 
-h1, h2, h3, h4 { letter-spacing: -0.021em; }
+h1, h2, h3, h4 { font-family: var(--serif); letter-spacing: -0.014em; }
 
-/* ---- navbar: a document header, ruled, not a floating translucent bar ---- */
-.navbar {
-  border-bottom: 1px solid var(--rule);
-  padding: 0 var(--gutter);
-  background: var(--paper);
+/* ---- the desk pad ----
+   On a wide screen the site is the sheet on a light bamboo desk: stitched edge, black corner pockets
+   over the paper. The desk and stitching stay put; the corners belong to the sheet and scroll
+   with it. Smaller screens have no margin to spare and get the sheet alone. `clip`, not `hidden`,
+   or the navbar stops sticking. */
+@media screen and (min-width: 1300px) {
+  :root { --pad-side: max(clamp(44px, 4vw, 80px), calc((100% - 1640px) / 2)); }
+  html {
+    background-color: var(--mat);
+    /* Daylight from the top, over pale bamboo strips. */
+    background-image: radial-gradient(110% 80% at 50% 0%, rgba(255, 255, 255, 0.42), rgba(255, 255, 255, 0) 75%), url('/img/desk-bamboo.svg');
+    background-attachment: fixed;
+  }
+  html::before {
+    content: ''; position: fixed; z-index: -1; pointer-events: none; inset: 14px;
+    border: 2px dashed var(--mat-stitch); border-radius: 12px;
+  }
+  body { position: relative; height: auto; min-height: 100%; background: transparent; padding: 34px 0 50px; }
+  body::after {
+    content: ''; position: absolute; z-index: 250; pointer-events: none;
+    inset: 24px calc(var(--pad-side) - 10px) 40px;
+    border: 100px solid transparent; border-image: url('/img/desk-corners.svg') 100;
+  }
+  #__docusaurus {
+    margin: 0 var(--pad-side);
+    min-height: calc(100vh - 84px);
+    background: var(--paper);
+    border-radius: 4px;
+    overflow: clip;
+    box-shadow: 0 1px 2px rgba(92, 68, 28, 0.24), 0 14px 36px -8px rgba(92, 68, 28, 0.36);
+  }
 }
-.navbar__inner { max-width: 1180px; margin: 0 auto; }
-.navbar__brand { gap: 0.45rem; }
-.navbar__logo { height: 26px; }
-.navbar__title { font-weight: 700; font-size: 1.06rem; letter-spacing: -0.03em; color: var(--ink); }
-.navbar__link { font-weight: 450; font-size: 0.97rem; color: var(--ink-soft); }
-.navbar__link:hover { color: var(--ink); }
+
+/* A cappuccino with the logo in its foam, a plant and a good pen: seen from above like the rest of the
+   desk, and only once there is a margin wide enough to hold them clear of the page. */
+@media screen and (min-width: 1900px) {
+  html::after {
+    content: ''; position: fixed; z-index: -1; pointer-events: none; inset: 0;
+    background: no-repeat;
+    background-image: url('/img/desk-cappuccino.svg'), url('/img/desk-plant.svg'), url('/img/desk-pen.svg');
+    background-position: left 4px top 34px, right -88px top -58px, right 2px top 56%;
+    background-size: 106px, 188px, 104px;
+  }
+}
+@media screen and (min-width: 2200px) {
+  html::after { background-position: left 40px top 36px, right -40px top -46px, right 64px top 58%; background-size: 210px, 300px, 134px; }
+}
+@media screen and (min-width: 2400px) {
+  html::after { background-position: left 84px top 48px, right -40px top -46px, right 130px top 58%; background-size: 270px, 300px, 158px; }
+}
+/* On a short window the pen would lie under the plant. */
+@media screen and (min-width: 1900px) and (max-height: 820px) {
+  html::after { background-image: url('/img/desk-cappuccino.svg'), url('/img/desk-plant.svg'); }
+}
+
+/* Smaller corners where the menu reaches closer to them. */
+@media screen and (min-width: 1300px) and (max-width: 1420px) {
+  body::after { border-width: 70px; }
+}
+
+/* ---- navbar ---- */
+.navbar { border-bottom: 1px solid var(--rule); padding: 0 var(--gutter); background: var(--paper); }
+.navbar__inner { max-width: calc(1180px - 2 * var(--gutter)); margin: 0 auto; }
+/* The app is the same product, so its links carry no "other website" icon. */
+.navbar__link svg[class*='iconExternalLink'], .footer__link-item svg[class*='iconExternalLink'], .menu__link svg[class*='iconExternalLink'] { display: none; }
+.navbar__brand { gap: 0.55rem; }
+.navbar__logo { height: 25px; margin-right: 0; }
+.navbar__logo img { height: 100%; width: auto; }
+.navbar__title { font-family: var(--serif); font-weight: 500; font-size: 1.62rem; letter-spacing: -0.02em; color: var(--ink); }
+.navbar__link { font-weight: 500; font-size: 0.98rem; color: var(--ink-soft); }
+.navbar__link:hover, .navbar__link--active { color: var(--ink); }
+.navbar__link--active { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.45em; }
 .navbar-cta {
   background: var(--ink-sig);
   color: var(--on-sig) !important;
-  padding: 0.42rem 0.95rem;
-  border-radius: 4px;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
   font-weight: 600;
   margin-left: 0.5rem;
 }
 .navbar-cta:hover { background: var(--ink-sig-deep); color: var(--on-sig) !important; }
-
-
+.navbar-sidebar__brand .navbar__title { font-size: 1.4rem; }
 
 /* ---- admonitions: Infima ships saturated stock greens and blues that land on a help page
    like a highlighter on a work order. Reuse the document palette instead: the same green the
@@ -233,12 +214,8 @@ h1, h2, h3, h4 { letter-spacing: -0.021em; }
 .theme-admonition-note,
 .theme-admonition-info { border-left-color: var(--ink-soft); }
 
-/* ---- footer: the foot of a document. A rule and small type, not a dark slab ---- */
+/* ---- footer ---- */
 .footer {
-  /* The footer is PAPER, run edge to edge. The desk margins stop at the top of it, so the band
-     is a single unbroken tone across the full width -- that is what makes it read as the
-     footer, rather than the colour being different. No 1320 column here; the links inside
-     keep the content measure so they still line up with the page above. */
   background: var(--paper);
   /* width:100% is required, not cosmetic. The footer is a flex item in a column, and `margin: 0
      auto` on a flex item CANCELS cross-axis stretch -- it collapsed to its content width (416px
@@ -246,7 +223,7 @@ h1, h2, h3, h4 { letter-spacing: -0.021em; }
      because it already carried width:100%. */
   width: 100%;
   border-top: 1px solid var(--rule);
-  padding: 2.6rem var(--gutter) 2.2rem;
+  padding: 3.4rem var(--gutter) 2.2rem;
   font-size: 0.98rem;
 }
 .footer__links { max-width: calc(1180px - 2 * var(--gutter)); margin: 0 auto 1.6rem; }
@@ -289,6 +266,7 @@ article a { text-underline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
@@ -344,26 +322,38 @@ article a { text-underline-offset: 2px; }
 }
 
 /* ---- a full navbar in every language ----
-   Spanish labels are longer ("Cómo funciona", "Desarrolladores", "Español (Latinoamérica)") and
-   the bar has to hold them all down to 997px, where Docusaurus switches to the menu. Labels never
-   wrap, and between there and 1600px the language menu shows just its icon -- the full names are
-   still in the list it opens. */
+   Spanish labels are longer and the bar is held to the page's width, so the language menu shows only
+   its icon; the full names are in the list it opens. Labels never wrap and the name never shrinks. */
 .navbar__item, .navbar__title { white-space: nowrap; }
-@media (min-width: 997px) and (max-width: 1600px) {
+.navbar__brand { flex-shrink: 0; }
+@media (min-width: 997px) {
+  .navbar__items--right { flex: 0 0 auto; }
   .navbar__items--right .dropdown > .navbar__link { font-size: 0; padding-left: 0.4rem; padding-right: 0.4rem; }
   .navbar__items--right .dropdown > .navbar__link svg { margin-right: 0; }
   .navbar__items--right .dropdown > .navbar__link::after { margin-left: 0.25rem; font-size: 0.97rem; }
-  .navbar__link { padding-left: 0.55rem; padding-right: 0.55rem; }
 }
-@media (min-width: 997px) and (max-width: 1160px) {
-  .navbar__link { font-size: 0.92rem; padding-left: 0.42rem; padding-right: 0.42rem; }
-  .navbar-cta { margin-left: 0.25rem; padding-left: 0.75rem; padding-right: 0.75rem; }
+@media (min-width: 997px) and (max-width: 1240px) {
+  .navbar__link { font-size: 0.94rem; padding-left: 0.45rem; padding-right: 0.45rem; }
+  .navbar__brand { margin-right: 0.5rem; }
+  .navbar__title { font-size: 1.4rem; }
+  .navbar-cta { margin-left: 0.25rem; padding-left: 0.8rem; padding-right: 0.8rem; }
 }
-/* The narrowest full bar in Spanish cannot hold the wordmark as well: the logo carries the brand
-   there until the menu takes over at 996px. */
-@media (min-width: 997px) and (max-width: 1080px) {
+
+/* Spanish needs a little more room again, and just above the phone menu there is only room for the mark. */
+@media (min-width: 997px) {
+  html[lang^='es'] .navbar__link:not(.navbar-cta) { padding-left: 0.42rem; padding-right: 0.42rem; }
+  html[lang^='es'] .navbar-cta { padding-left: 0.8rem; padding-right: 0.8rem; }
+  html[lang^='es'] .navbar__brand { margin-right: 0.4rem; }
+}
+@media (min-width: 997px) and (max-width: 1099px) {
   html[lang^='es'] .navbar__title { display: none; }
 }
 
 /* Admonition titles in the sentence case of everything else, not tracked-out capitals. */
 .theme-admonition [class*='admonitionHeading'] { text-transform: none; font-size: 0.95rem; letter-spacing: 0; }
+
+/* The footer's columns start where the page's text starts. */
+@media (min-width: 997px) {
+  .footer__links .footer__col:first-child { padding-left: 0; }
+  .footer__links.row { margin-left: auto; margin-right: auto; }
+}

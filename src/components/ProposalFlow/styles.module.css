@@ -31,13 +31,13 @@
   border: 1px solid var(--rule);
   padding: 14px 15px 13px;
 }
-.notesTitle { font-size: 0.86rem; font-weight: 700; color: var(--ink); letter-spacing: -0.012em; }
+.notesTitle { font-size: 0.99rem; font-weight: 700; color: var(--ink); letter-spacing: -0.012em; }
 .box {
   margin-top: 9px;
   background: var(--panel);
   border: 1px solid var(--rule);
   padding: 9px 11px;
-  font-size: 0.86rem;
+  font-size: 0.99rem;
   line-height: 1.5;
   color: var(--ink);
 }
@@ -67,7 +67,7 @@
 }
 .mic svg { width: 14px; height: 14px; }
 .draftBtn {
-  font-size: 0.84rem;
+  font-size: 0.97rem;
   font-weight: 600;
   color: var(--on-sig);
   background: var(--ink-sig);
@@ -86,7 +86,7 @@
   align-items: baseline;
   padding: 8px 0;
   border-bottom: 1px solid var(--rule);
-  font-size: 0.88rem;
+  font-size: 1.00rem;
   color: var(--ink-faint);
   transition: color 0.3s ease;
 }
@@ -94,7 +94,7 @@
 .tick { width: 14px; height: 14px; color: transparent; transition: color 0.3s ease; align-self: center; }
 .tick svg { width: 14px; height: 14px; display: block; }
 .stageName { font-weight: 600; }
-.stageCol { font-family: var(--mono); font-size: 0.74rem; white-space: nowrap; }
+.stageCol { font-family: var(--mono); font-size: 0.85rem; white-space: nowrap; }
 .stages li[data-st='now'] { color: var(--ink); }
 .stages li[data-st='done'] { color: var(--ink); }
 .stages li[data-st='done'] .tick { color: var(--ok); }
@@ -116,25 +116,25 @@
   background: var(--field);
   border-bottom: 1px solid var(--rule);
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.82rem;
   color: var(--ink-faint);
 }
 .docBody { padding: 18px 20px 16px; }
 .docHead { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
-.docMark { width: 62px; height: 13px; background: var(--ink); margin-bottom: 11px; }
-.docTitle { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.028em; color: var(--ink); }
-.docMeta { font-family: var(--mono); font-size: 0.68rem; line-height: 1.85; text-align: right; color: var(--ink-faint); }
+.docMark { width: 30px; height: 30px; border-radius: 50%; background: var(--ink-sig); margin-bottom: 10px; }
+.docTitle { font-family: var(--serif); font-size: 1.7rem; line-height: 1; letter-spacing: -0.02em; color: var(--ink); }
+.docMeta { font-family: var(--mono); font-size: 0.82rem; line-height: 1.85; text-align: right; color: var(--ink-faint); }
 .docMeta b { color: var(--ink); font-weight: 500; margin-left: 9px; }
 .docRule { height: 2px; background: var(--rule-firm); margin: 13px 0 12px; }
 .who { margin: 0 0 12px; display: grid; gap: 7px; }
 .who div { display: grid; grid-template-columns: 5.4rem minmax(0, 1fr); gap: 10px; }
-.who dt { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-faint); padding-top: 2px; }
-.who dd { margin: 0; font-size: 0.84rem; line-height: 1.45; color: var(--ink); }
-.who dd span { display: block; color: var(--ink-soft); font-size: 0.8rem; }
-.docLabel { font-family: var(--mono); font-size: 0.68rem; color: var(--ink-faint); margin-bottom: 6px; }
+.who dt { font-family: var(--mono); font-size: 0.82rem; color: var(--ink-faint); padding-top: 2px; }
+.who dd { margin: 0; font-size: 0.97rem; line-height: 1.45; color: var(--ink); }
+.who dd span { display: block; color: var(--ink-soft); font-size: 0.92rem; }
+.docLabel { font-family: var(--mono); font-size: 0.82rem; color: var(--ink-faint); margin-bottom: 6px; }
 
 /* Docusaurus dresses every table (display:block, a border per cell, zebra rows); undo all three. */
-.items { width: 100%; display: table; border-collapse: collapse; border: 0; margin: 0; font-size: 0.84rem; }
+.items { width: 100%; display: table; border-collapse: collapse; border: 0; margin: 0; font-size: 0.97rem; }
 .items tr,
 .items tr:nth-child(2n) { background: none; border: 0; }
 .items td {
@@ -147,14 +147,14 @@
 }
 .items td:last-child { text-align: right; white-space: nowrap; padding-left: 12px; }
 .items .off td { color: var(--ink-sig); }
-.items .sum td { font-weight: 800; font-size: 0.96rem; border-bottom: 0; padding-top: 8px; }
+.items .sum td { font-weight: 800; font-size: 1.00rem; border-bottom: 0; padding-top: 8px; }
 .items tr[data-on='false'] { transform: translateY(4px); }
 .items tr[data-on='true'] { transform: none; }
 
 /* The acceptance block: the customer's line, where the mark draws itself; then SIGNED. */
 .sign { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 18px; align-items: end; }
 .signLine { height: 30px; border-bottom: 1.5px solid var(--ink); position: relative; }
-.sign small { display: block; font-family: var(--mono); font-size: 0.64rem; color: var(--ink-faint); margin-top: 4px; }
+.sign small { display: block; font-family: var(--mono); font-size: 0.82rem; color: var(--ink-faint); margin-top: 4px; }
 .ink {
   position: absolute;
   left: 1px;
@@ -172,18 +172,18 @@
 }
 .ink[data-signed='true'] { stroke-dashoffset: 0; }
 .signedCell { align-self: end; }
-/* Green, not signature ink: a completed state, as the home page's SIGNED mark. */
+/* Green, not signature ink: a completed state, so it is not mistaken for something still to do. */
 .stamp {
   display: inline-flex;
   background: var(--ok);
   color: #fff;
   font-family: var(--mono);
-  font-size: 0.6rem;
-  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+  font-weight: 600;
   padding: 2px 6px;
   border-radius: 2px;
 }
-[data-theme='dark'] .stamp { color: #0b1f3a; }
 .sealed {
   display: flex;
   justify-content: space-between;
@@ -194,14 +194,14 @@
   padding-top: 10px;
   border-top: 1px solid var(--rule);
 }
-.sealLine { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 0.66rem; color: var(--ink-faint); }
+.sealLine { display: inline-flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 0.82rem; color: var(--ink-faint); }
 .sealDot { width: 6px; height: 6px; border-radius: 50%; background: var(--ok); flex: none; }
 .pdf {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: 0.82rem;
   color: var(--ok);
   background: var(--ok-wash);
   border: 1px solid rgba(21, 112, 74, 0.22);
@@ -216,13 +216,13 @@
   align-items: center;
   gap: 1rem;
   margin-top: 10px;
-  font-size: 0.86rem;
+  font-size: 0.99rem;
   color: var(--ink-faint);
 }
 .replay {
   flex: none;
   font: inherit;
-  font-size: 0.86rem;
+  font-size: 0.99rem;
   font-weight: 600;
   color: var(--ink);
   background: transparent;

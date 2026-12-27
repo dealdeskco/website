@@ -61,5 +61,5 @@ Cualquier cambio rompe la coincidencia.
 ## Qué leer a continuación
 
 - [Precios y qué cuenta como envío](/pricing)
-- [Cómo funciona, paso a paso](/how-it-works)
+- [Cómo funciona, paso a paso](/quotes)
 - [Use Deal Desk con su agente de IA](./ai-agents.md)

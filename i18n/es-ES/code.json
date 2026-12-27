@@ -11,15 +11,6 @@
   "contact.meta.description": {
     "message": "Preguntas sobre Deal Desk Studio, los precios o si se adapta a la forma en que usted presupuesta su trabajo."
   },
-  "contact.kicker": {
-    "message": "Contacto"
-  },
-  "contact.title": {
-    "message": "Cuéntenos qué está presupuestando."
-  },
-  "contact.lede": {
-    "message": "Preguntas sobre precios, si se adapta a su sector o qué ocurre con un documento después de firmarse: envíelas aquí y le responderá una persona."
-  },
   "contact.existing": {
     "message": "¿Ya usa Deal Desk y necesita ayuda con un negocio en curso? Responda cualquier correo electrónico que le haya enviado el producto: así nos llega más rápido. Respondemos en un día laborable."
   },
@@ -53,137 +44,20 @@
   "contact.privacy": {
     "message": "Usamos su mensaje para responderle y para nada más. Sin listas ni secuencias de correos."
   },
-  "howItWorks.stage.1.h": {
-    "message": "Empiece con la conversación"
-  },
-  "howItWorks.stage.1.p": {
-    "message": "Pegue las notas de una llamada, la transcripción de una reunión o un hilo de correos. O pulse el micrófono y describa el trabajo en voz alta mientras lo tiene fresco, incluso de vuelta en el coche. No hay plantilla que elegir ni formulario que rellenar primero, y el dictado funciona en el móvil sin instalar nada."
-  },
   "howItWorks.stage.1.col": {
     "message": "cerca de un minuto"
-  },
-  "howItWorks.stage.2.h": {
-    "message": "Lea un borrador real, no una página en blanco"
-  },
-  "howItWorks.stage.2.p": {
-    "message": "Alcance, partidas, cantidades, descuentos, condiciones de pago y ambos bloques de firma, completos y sobre su membrete. Precios plurianuales con descuentos por año, sus propios supuestos y condiciones, y fotos del lugar o maquetas dentro del documento. Todo se puede editar y nada queda bloqueado."
   },
   "howItWorks.stage.2.col": {
     "message": "unos minutos"
   },
-  "howItWorks.stage.3.h": {
-    "message": "Consiga la firma mientras sigue el interés"
-  },
-  "howItWorks.stage.3.p": {
-    "message": "Entregue su móvil y recoja la firma allí mismo, o envíe por correo electrónico un enlace de un solo uso para que firmen en su propio dispositivo. Los enlaces remotos caducan a las 72 horas y pueden protegerse con un código de un solo uso enviado al correo electrónico del propio firmante."
-  },
   "howItWorks.stage.3.col": {
     "message": "en la misma visita"
-  },
-  "howItWorks.stage.4.h": {
-    "message": "Conserve algo en lo que pueda confiar"
-  },
-  "howItWorks.stage.4.p": {
-    "message": "El PDF final incluye un Certificado de finalización y un sello criptográfico: quién firmó, cuándo, desde dónde, cómo se identificó y la dinámica del trazo de la firma. Cualquier persona puede verificar que una copia no fue modificada sin tener que confiar en nosotros."
-  },
-  "howItWorks.stage.4.col": {
-    "message": "permanente"
-  },
-  "howItWorks.limit.1.name": {
-    "message": "No es un abogado"
-  },
-  "howItWorks.limit.1.desc": {
-    "message": "Usted define la redacción de los términos, y la redacción predeterminada es un punto de partida para una propuesta, no un texto contractual revisado para un compromiso regulado o de alto valor."
-  },
-  "howItWorks.limit.2.name": {
-    "message": "En persona no es un tercero neutral"
-  },
-  "howItWorks.limit.2.desc": {
-    "message": "Firmar en su dispositivo demuestra la posesión de su sesión, y el certificado dice exactamente eso. Para un contrato de alto valor o que probablemente se impugne, considere un servicio de firma electrónica de un tercero neutral."
-  },
-  "howItWorks.limit.3.name": {
-    "message": "El borrador aún requiere su revisión"
-  },
-  "howItWorks.limit.3.desc": {
-    "message": "Lee bien sus notas, pero no sabe cuánto le presupuestó al vecino el mes pasado. Cada número se puede editar, y los campos obligatorios se verifican antes de que pueda exportar."
-  },
-  "howItWorks.meta.title": {
-    "message": "Cómo funciona"
-  },
-  "howItWorks.meta.description": {
-    "message": "De una conversación a una propuesta firmada y sellada en una sola sesión. Cada paso, y sus límites reales."
-  },
-  "howItWorks.title": {
-    "message": "De una conversación a un documento firmado."
-  },
-  "howItWorks.meta.stages": {
-    "message": "Etapas"
-  },
-  "howItWorks.meta.stagesValue": {
-    "message": "Cuatro"
-  },
-  "howItWorks.meta.time": {
-    "message": "Tiempo habitual"
-  },
-  "howItWorks.meta.timeValue": {
-    "message": "Una sola sesión"
-  },
-  "howItWorks.meta.signatures": {
-    "message": "Firmas"
-  },
-  "howItWorks.meta.signaturesValue": {
-    "message": "En persona o a distancia"
-  },
-  "howItWorks.lede": {
-    "message": "Usted fija el precio. Deal Desk lo convierte en una propuesta terminada que su cliente puede leer y firmar, en minutos en lugar de horas."
-  },
-  "howItWorks.limits.heading": {
-    "message": "Lo que esto no es"
-  },
-  "howItWorks.limits.note": {
-    "message": "Vale la pena decirlo con claridad, porque la alternativa es descubrirlo en el peor momento."
-  },
-  "howItWorks.close.heading": {
-    "message": "Pruébelo con el último trabajo que presupuestó."
-  },
-  "howItWorks.close.note": {
-    "message": "Pegue las notas que ya tiene y vea lo que obtiene. Redactar es gratis."
   },
   "common.cta.startFree": {
     "message": "Comenzar gratis"
   },
   "common.cta.seePricing": {
     "message": "Ver precios"
-  },
-  "home.transcript.title": {
-    "message": "Transcripción de la llamada"
-  },
-  "home.transcript.tab.transcript": {
-    "message": "Transcripción"
-  },
-  "home.transcript.tab.summary": {
-    "message": "Resumen"
-  },
-  "home.transcript.tab.actions": {
-    "message": "Tareas"
-  },
-  "home.transcript.customer": {
-    "message": "Cliente"
-  },
-  "home.transcript.line1": {
-    "message": "Vamos a renovar el patio antes de las reservas de primavera. ¿Pueden encargarse de las plantas y la iluminación?"
-  },
-  "home.transcript.you": {
-    "message": "Usted"
-  },
-  "home.transcript.line2": {
-    "message": "Sí: diseño e instalación de la fase uno, más riego e iluminación de senderos."
-  },
-  "home.transcript.line3": {
-    "message": "Me parece bien. Por favor, envíenos la propuesta."
-  },
-  "home.doc.title": {
-    "message": "PROPUESTA"
   },
   "home.doc.date": {
     "message": "Fecha"
@@ -200,272 +74,23 @@
   "home.doc.preparedBy": {
     "message": "Preparada por"
   },
-  "home.doc.commercialTerms": {
-    "message": "Condiciones comerciales"
-  },
-  "home.doc.line1": {
-    "message": "Diseño e instalación — Fase 1"
-  },
   "home.doc.line2": {
     "message": "Riego e iluminación"
-  },
-  "home.doc.discount": {
-    "message": "Descuento del primer año (10%)"
   },
   "home.doc.total": {
     "message": "Total"
   },
-  "home.doc.acceptance": {
-    "message": "Aceptación"
-  },
   "home.doc.owner": {
     "message": "Propietaria"
   },
-  "home.doc.signed": {
-    "message": "FIRMADO"
-  },
-  "home.doc.sealed": {
-    "message": "Sellado · verificar"
-  },
-  "home.close.signatureCaption": {
-    "message": "Firma autorizada"
-  },
-  "home.caps.1.t": {
-    "message": "Propuestas profesionales"
-  },
-  "home.caps.1.d": {
-    "message": "Con su marca, precisas y listas para enviar."
-  },
-  "home.caps.2.t": {
-    "message": "Precios integrados"
-  },
-  "home.caps.2.d": {
-    "message": "Convierta el alcance en partidas en segundos."
-  },
-  "home.caps.3.t": {
-    "message": "Firma del cliente"
-  },
-  "home.caps.3.d": {
-    "message": "Firma en el momento desde cualquier dispositivo."
-  },
-  "home.caps.4.t": {
-    "message": "PDF sellado"
-  },
-  "home.caps.4.d": {
-    "message": "A prueba de alteraciones, con registro de auditoría."
-  },
-  "home.caps.6.t": {
-    "message": "Cifrado en reposo"
-  },
-  "home.caps.6.d": {
-    "message": "Sus propuestas y documentos se guardan cifrados en disco."
-  },
-  "home.flow.1.t": {
-    "message": "Capturar"
-  },
-  "home.flow.1.d": {
-    "message": "Llamada, transcripción o notas."
-  },
-  "home.flow.2.t": {
-    "message": "Generar"
-  },
-  "home.flow.2.d": {
-    "message": "Alcance, precios y propuesta."
-  },
-  "home.flow.3.t": {
-    "message": "Enviar y firmar"
-  },
-  "home.flow.3.d": {
-    "message": "El cliente firma en minutos."
-  },
-  "home.flow.4.t": {
-    "message": "Sellar"
-  },
-  "home.flow.4.d": {
-    "message": "Reciba un PDF certificado."
-  },
-  "home.included.1.name": {
-    "message": "Redacte a partir de una conversación"
-  },
-  "home.included.1.desc": {
-    "message": "Pegue notas de una llamada, una transcripción o un hilo de correos. O mantenga pulsado el micrófono y describa el trabajo en voz alta de vuelta en el coche. El alcance, las partidas, los descuentos y los términos vuelven ya completos."
-  },
-  "home.included.col.everyPlan": {
-    "message": "todos los planes"
-  },
-  "home.included.2.name": {
-    "message": "Su membrete"
-  },
-  "home.included.2.desc": {
-    "message": "Su logotipo, su color, su firmante autorizado y la redacción de sus términos, en el documento y en el correo electrónico que lo entrega. Su cliente ve su empresa, no la nuestra."
-  },
-  "home.included.3.name": {
-    "message": "Firma en el lugar"
-  },
-  "home.included.3.desc": {
-    "message": "Toque la línea de firma y el panel ocupa toda la pantalla, como en un terminal de pago. Con el dedo, un lápiz óptico o el ratón."
-  },
-  "home.included.4.name": {
-    "message": "Firma desde cualquier lugar"
-  },
-  "home.included.4.desc": {
-    "message": "Un enlace de un solo uso que caduca a las 72 horas. Su cliente firma en su propio dispositivo, si lo desea protegido con un código de un solo uso enviado a su correo electrónico."
-  },
-  "home.included.5.name": {
-    "message": "Certificado de finalización"
-  },
-  "home.included.5.desc": {
-    "message": "Quién firmó, cuándo, desde dónde, cómo se identificó y la dinámica del trazo de la firma, no solo una imagen de ella. Impreso en su propia página."
-  },
-  "home.included.6.name": {
-    "message": "Sello criptográfico"
-  },
-  "home.included.6.desc": {
-    "message": "El PDF final se firma con una clave Ed25519. Cualquier persona puede comprobar, con la clave pública publicada, que una copia es idéntica al original byte por byte."
-  },
-  "home.steps.1.h": {
-    "message": "Hable, pegue o dicte"
-  },
-  "home.steps.1.p": {
-    "message": "No hay plantilla que elegir ni formulario que rellenar primero. Frases a medias, números tachados y «unos 18k por la fase uno» son exactamente lo que espera."
-  },
-  "home.steps.2.h": {
-    "message": "Lea un borrador real"
-  },
-  "home.steps.2.p": {
-    "message": "Con precios, sobre su membrete y con ambos bloques de firma en su lugar. Todo se puede editar y nada queda bloqueado. Los campos obligatorios se verifican antes de que pueda exportar."
-  },
-  "home.steps.3.h": {
-    "message": "Recoja la firma"
-  },
-  "home.steps.3.p": {
-    "message": "Allí mismo con su móvil, o mediante un enlace de un solo uso al móvil de su cliente. En ambos casos obtiene un PDF sellado respaldado por un registro de auditoría."
-  },
-  "home.meta.title": {
-    "message": "De la conversación al documento firmado"
-  },
-  "home.meta.description": {
-    "message": "Deal Desk convierte una llamada, una transcripción o unas pocas notas en una propuesta con precios y con su marca que su cliente puede firmar en el momento."
-  },
-  "home.hero.eyebrow": {
-    "message": "Llamada. Alcance. Precio. Firma."
-  },
-  "home.hero.title": {
-    "message": "De la conversación al {signed}, en una sola sesión."
-  },
-  "home.hero.title.signed": {
-    "message": "documento firmado"
-  },
-  "home.hero.lede": {
-    "message": "Convierta una llamada, una transcripción o unas pocas notas en una propuesta con precios que su cliente puede firmar, y reciba un PDF sellado con evidencia del acuerdo."
-  },
   "common.cta.seeHowItWorks": {
     "message": "Ver cómo funciona"
-  },
-  "home.hero.assurance.noCard": {
-    "message": "Sin tarjeta de crédito"
-  },
-  "home.hero.assurance.freeToDraft": {
-    "message": "Redactar es gratis"
-  },
-  "home.hero.assurance.minutes": {
-    "message": "Listo en minutos"
-  },
-  "home.flow.heading": {
-    "message": "Una forma más rápida de cerrar"
-  },
-  "home.flow.note": {
-    "message": "Todo lo que hay entre una llamada y un PDF sellado, sin el trabajo tedioso."
-  },
-  "home.steps.heading": {
-    "message": "Tres pasos, una sola sesión"
-  },
-  "home.steps.note": {
-    "message": "Lo que lleva tiempo es volver a escribir lo que usted ya decidió."
-  },
-  "home.included.heading": {
-    "message": "Qué incluye"
-  },
-  "home.included.note": {
-    "message": "Un documento real, debidamente firmado. No un enlace que caduca."
-  },
-  "home.evidence.heading": {
-    "message": "Puede demostrar qué se firmó"
-  },
-  "home.evidence.p1": {
-    "message": "Cada propuesta sellada incluye un Certificado de finalización y una firma Ed25519. Cualquier persona puede comprobar una copia con la clave publicada. Si cambia un solo carácter, la verificación falla."
-  },
-  "home.evidence.p2": {
-    "message": "Y decimos lo que no es: una firma recogida en su propio móvil demuestra la posesión de su sesión, y el certificado lo indica. Para un negocio que podría impugnarse, considere un servicio de firma electrónica de un tercero neutral."
-  },
-  "home.receipt.document": {
-    "message": "Documento"
-  },
-  "home.receipt.sealed": {
-    "message": "Sellado"
-  },
-  "home.receipt.algorithm": {
-    "message": "Algoritmo"
-  },
-  "home.receipt.verdict": {
-    "message": "Idéntico byte por byte al documento sellado"
   },
   "home.price.heading": {
     "message": "Redactar es gratis"
   },
   "home.price.note": {
     "message": "Envíe tres negocios al mes sin coste. ¿Necesita más? Los planes empiezan en $9."
-  },
-  "home.price.col.plan": {
-    "message": "Plan"
-  },
-  "home.price.col.monthly": {
-    "message": "Mensual"
-  },
-  "home.price.col.extra": {
-    "message": "Cada negocio enviado adicional"
-  },
-  "home.price.col.users": {
-    "message": "Usuarios"
-  },
-  "home.price.free.name": {
-    "message": "Gratis"
-  },
-  "home.price.free.sub": {
-    "message": "3 negocios enviados al mes, sin tarjeta"
-  },
-  "home.price.starter.sub": {
-    "message": "50 negocios enviados incluidos cada mes"
-  },
-  "home.price.after50": {
-    "message": "después de 50"
-  },
-  "home.price.pro.sub": {
-    "message": "200 negocios enviados incluidos cada mes"
-  },
-  "home.price.after200": {
-    "message": "después de 200"
-  },
-  "home.price.team.sub": {
-    "message": "1000 negocios enviados incluidos cada mes"
-  },
-  "home.price.after1000": {
-    "message": "después de 1000"
-  },
-  "home.price.unlimited": {
-    "message": "Ilimitados"
-  },
-  "home.price.terms": {
-    "message": "Precios en USD. Pueden aplicarse impuestos."
-  },
-  "home.price.fullPricing": {
-    "message": "Todos los precios y qué cuenta como envío"
-  },
-  "home.close.heading": {
-    "message": "Envíe la próxima el mismo día."
-  },
-  "home.close.note": {
-    "message": "Configure su membrete una sola vez. A partir de ahí, cada propuesta está a una conversación de distancia."
   },
   "common.cta.talkToUs": {
     "message": "Hable con nosotros"
@@ -527,122 +152,20 @@
   "pricing.plan.team.cta": {
     "message": "Comenzar con Team"
   },
-  "pricing.everyPlan.documents": {
-    "message": "Presupuestos, propuestas y contratos"
-  },
-  "pricing.everyPlan.ai": {
-    "message": "Redacción con IA a partir de sus notas"
-  },
-  "pricing.everyPlan.sign": {
-    "message": "Firma electrónica y exportación a PDF"
-  },
-  "pricing.everyPlan.branding": {
-    "message": "Su propia marca y sus propios términos"
-  },
-  "pricing.everyPlan.spanish": {
-    "message": "Documentos en inglés o en español"
-  },
-  "pricing.billing.send.name": {
-    "message": "Se cuenta al enviar"
-  },
-  "pricing.billing.send.desc": {
-    "message": "Un negocio cuenta cuando se envía a firma, no cuando se genera. Los borradores, las ediciones y las regeneraciones son gratuitos."
-  },
-  "pricing.billing.send.col": {
-    "message": "Al enviar"
-  },
-  "pricing.billing.resets.name": {
-    "message": "Lo incluido se restablece cada mes"
-  },
-  "pricing.billing.resets.desc": {
-    "message": "Los negocios incluidos se restablecen al inicio de cada mes de facturación. En un plan de pago, los envíos que superen lo incluido se facturan con la tarifa de su plan; en Gratis, usted elige un plan para seguir enviando."
-  },
-  "pricing.billing.resets.col": {
-    "message": "Mensual"
-  },
-  "pricing.billing.once.name": {
-    "message": "Se cuenta una vez por negocio"
-  },
-  "pricing.billing.once.desc": {
-    "message": "El uso se registra en el propio negocio, así que reenviarlo o corregirlo nunca cuenta una segunda vez."
-  },
-  "pricing.billing.once.col": {
-    "message": "Una vez"
-  },
-  "pricing.billing.change.name": {
-    "message": "Cambie de plan cuando quiera"
-  },
-  "pricing.billing.change.desc": {
-    "message": "Las mejoras de plan se aplican de inmediato. Los cambios a un plan menor se aplican al final del mes que ya pagó."
-  },
-  "pricing.billing.change.col": {
-    "message": "En cualquier momento"
-  },
-  "pricing.billing.cancel.name": {
-    "message": "Cancele cuando quiera"
-  },
-  "pricing.billing.cancel.desc": {
-    "message": "Sin contrato ni cargo por cancelación. Su plan sigue activo hasta el final del mes de facturación que ya pagó y luego su cuenta pasa al plan Gratis."
-  },
-  "pricing.billing.cancel.col": {
-    "message": "En cualquier momento"
-  },
   "pricing.faq.counts.q": {
     "message": "¿Qué cuenta como un negocio enviado?"
-  },
-  "pricing.faq.counts.a": {
-    "message": "Un negocio cuenta cuando usted envía una propuesta, un formulario de pedido o un contrato a firma, o lo marca como enviado o firmado. Redactar a partir de notas, editar, regenerar y previsualizar el PDF nunca cuentan. Puede preparar un presupuesto veinte veces y cuenta una sola vez."
   },
   "pricing.faq.over.q": {
     "message": "¿Qué pasa si supero los negocios incluidos?"
   },
-  "pricing.faq.over.a": {
-    "message": "En un plan de pago, nada deja de funcionar: cada negocio enviado adicional se factura con la tarifa de su plan —$0.50 en Starter, $0.25 en Pro, $0.10 en Team— en su próxima factura. En Gratis, usted elige un plan para seguir enviando; redactar sigue siendo gratis."
-  },
-  "pricing.faq.twice.q": {
-    "message": "¿Se me cobra dos veces si reenvío el mismo negocio?"
-  },
-  "pricing.faq.twice.a": {
-    "message": "No. El uso se registra en el negocio, no en la acción, así que un mismo negocio se cuenta como máximo una sola vez. Corregir una errata y reenviarlo no cuesta nada adicional."
-  },
-  "pricing.faq.switch.q": {
-    "message": "¿Puedo cambiar de plan más adelante?"
-  },
-  "pricing.faq.switch.a": {
-    "message": "Sí, en cualquier dirección. Las mejoras de plan se aplican de inmediato, y la diferencia prorrateada por el resto del mes se cobra en ese momento. Los cambios a un plan menor se aplican al final del mes que ya pagó."
-  },
-  "pricing.faq.contract.q": {
-    "message": "¿Hay un contrato?"
-  },
-  "pricing.faq.contract.a": {
-    "message": "Sin contrato, sin cargo de configuración y sin plazo mínimo. Cancele cuando quiera: su plan sigue activo hasta el final del mes de facturación que ya pagó y luego su cuenta pasa al plan Gratis."
-  },
   "pricing.faq.branding.q": {
     "message": "¿Mis propuestas llevan mi marca?"
-  },
-  "pricing.faq.branding.a": {
-    "message": "Sí, en todos los planes, incluido Gratis. Su logotipo, su color, su firmante autorizado y la redacción de sus términos, en el documento y en el correo electrónico que lo entrega. Su cliente ve su empresa, no la nuestra."
   },
   "pricing.meta.title": {
     "message": "Precios"
   },
   "pricing.meta.description": {
     "message": "Redactar es gratis y lo seguirá siendo. Envíe tres negocios al mes sin coste. ¿Necesita más? Los planes empiezan en $9."
-  },
-  "pricing.eyebrow": {
-    "message": "Precios"
-  },
-  "pricing.title": {
-    "message": "Gratis para empezar."
-  },
-  "pricing.lede": {
-    "message": "Redactar es gratis y lo seguirá siendo. Envíe tres negocios al mes sin coste. ¿Necesita más? Los planes empiezan en $9."
-  },
-  "pricing.plans.heading": {
-    "message": "Planes"
-  },
-  "pricing.plans.note": {
-    "message": "Sin contrato ni cargo de configuración. Cambie de plan en cualquier dirección cuando quiera."
   },
   "pricing.plans.mostPopular": {
     "message": "Más popular"
@@ -653,80 +176,14 @@
   "pricing.plans.terms": {
     "message": "Precios en USD. Pueden aplicarse impuestos."
   },
-  "pricing.everyPlan.heading": {
-    "message": "En todos los planes"
-  },
-  "pricing.everyPlan.note": {
-    "message": "Los planes difieren en usuarios, negocios enviados, la biblioteca de la empresa, el acceso para desarrolladores y las unidades conectadas. Todo lo demás está en todos, incluido Gratis."
-  },
-  "pricing.addon.heading": {
-    "message": "Complemento"
-  },
-  "pricing.addon.note": {
-    "message": "Para empresas que responden solicitudes de propuestas. Disponible en cualquier plan de pago."
-  },
   "pricing.addon.std.name": {
     "message": "Respuesta a licitaciones"
-  },
-  "pricing.addon.std.usage": {
-    "message": "3 respuestas al mes incluidas, luego $39 cada una. Incluye la búsqueda de licitaciones (SAM.gov, el ESBD de Texas, contratos federales que se vuelven a licitar y las alertas de licitaciones que reenvía desde otros portales) y los recordatorios de plazos."
-  },
-  "pricing.addon.std.price": {
-    "message": "+$99/mes o $990/año"
   },
   "pricing.addon.pro.name": {
     "message": "Respuesta a licitaciones Pro"
   },
-  "pricing.addon.pro.usage": {
-    "message": "Todo lo de Respuesta a licitaciones, con 10 respuestas al mes incluidas, luego $35 cada una. Para equipos que responden varias convocatorias al mes."
-  },
-  "pricing.addon.pro.price": {
-    "message": "+$299/mes o $2,990/año"
-  },
-  "pricing.addon.unit.name": {
-    "message": "Qué cuenta como una respuesta"
-  },
-  "pricing.addon.unit.desc": {
-    "message": "Un documento de RFI, RFP o sondeo de mercado (sources sought), que cuenta una vez cuando se lee correctamente. Redactar, volver a redactar y editar sus respuestas nunca cuenta de nuevo. Los usuarios vienen de su plan. Los socios de diseño tienen la respuesta a licitaciones incluida, y las cuentas con el complemento anterior de $49 lo conservan hasta que lo cambien."
-  },
-  "pricing.addon.match.col.both": {
-    "message": "Incluida en ambos niveles"
-  },
-  "home.rfp.terms.tiers": {
-    "message": "Un complemento para cualquier plan de pago, desde $99 al mes."
-  },
-  "rfp.hero.terms.tiers": {
-    "message": "La respuesta a licitaciones es un complemento para cualquier plan de pago, desde $99 al mes."
-  },
-  "rfp.price.desc.tiers": {
-    "message": "Una respuesta es un documento de RFI, RFP o sondeo de mercado (sources sought), que cuenta una vez cuando se lee correctamente. Los socios de diseño lo tienen incluido."
-  },
   "agents.plan.rfp.price": {
     "message": "Desde $99/mes"
-  },
-  "pricing.addon.name": {
-    "message": "Respuesta a licitaciones"
-  },
-  "pricing.addon.desc": {
-    "message": "Suba una solicitud de propuestas (RFP), una solicitud de información (RFI) o un formulario de su cliente. Deal Desk lo divide en cada requisito, redacta respuestas a partir de lo que su empresa ya sabe y las revisa como lo haría un evaluador."
-  },
-  "pricing.addon.usage": {
-    "message": "5 documentos al mes incluidos, luego $10 cada uno. Los socios de diseño lo tienen incluido."
-  },
-  "pricing.addon.price": {
-    "message": "+$49/mes"
-  },
-  "pricing.billing.heading": {
-    "message": "Cómo funciona la facturación"
-  },
-  "pricing.billing.note": {
-    "message": "Basada en el uso y predecible. Nunca se le cobra por el trabajo en curso."
-  },
-  "pricing.faq.heading": {
-    "message": "Preguntas"
-  },
-  "pricing.faq.note": {
-    "message": "Las que vale la pena responder antes de que introduzca una tarjeta, no después."
   },
   "pricing.close.heading": {
     "message": "Presupueste el próximo trabajo hoy."
@@ -1061,138 +518,6 @@
     "message": "Etiquetas",
     "description": "The title of the tag list page"
   },
-  "home.rfp.heading": {
-    "message": "Responda la RFP con lo que ya sabe"
-  },
-  "home.rfp.note": {
-    "message": "Para firmas de consultoría y para cualquiera que responda RFP, RFI y formularios de clientes."
-  },
-  "home.rfp.p1": {
-    "message": "Suba el documento. Deal Desk lo divide en cada requisito, conserva la numeración propia del documento y encuentra cómo se calificará cada uno. El resultado es la matriz de cumplimiento: todos los requisitos en una sola lista, sin nada que buscar."
-  },
-  "home.rfp.p2": {
-    "message": "Luego redacta cada respuesta a partir de sus propuestas anteriores, declaraciones de capacidades y currículums, y cita los pasajes que usó. Cuando a un borrador le falta un dato, lo indica en lugar de inventarlo, y unas pocas preguntas breves completan lo que falta. Sus respuestas se guardan, así que la próxima RFP ya las conoce."
-  },
-  "home.rfp.link": {
-    "message": "Cómo funciona la respuesta a licitaciones"
-  },
-  "home.rfp.terms": {
-    "message": "Un complemento para cualquier plan de pago: $49 al mes."
-  },
-  "pricing.addon.link": {
-    "message": "Cómo funciona"
-  },
-  "rfp.stage.upload.h": {
-    "message": "Suba el documento"
-  },
-  "rfp.stage.upload.p": {
-    "message": "Una RFP, una RFI o un formulario propio del cliente: un PDF con texto seleccionable, un archivo de Word .docx o texto pegado, de hasta unas 100 páginas. Leer un documento extenso lleva unos minutos."
-  },
-  "rfp.stage.matrix.h": {
-    "message": "Obtenga la matriz de cumplimiento"
-  },
-  "rfp.stage.matrix.p": {
-    "message": "Cada requisito por separado en una lista numerada, con las referencias propias del documento, como L.4, la sección en la que se encuentra, de qué tipo es (una pregunta, un requisito, un campo de formulario o una instrucción) y si es obligatorio."
-  },
-  "rfp.stage.eval.h": {
-    "message": "Vea cómo se calificará"
-  },
-  "rfp.stage.eval.p": {
-    "message": "Lectura del evaluador encuentra los criterios de evaluación en el documento y muestra, en cada requisito, cómo se califica, citando las palabras del propio documento."
-  },
-  "rfp.stage.draft.h": {
-    "message": "Redacte cada respuesta con lo que ya sabe"
-  },
-  "rfp.stage.draft.p": {
-    "message": "Añada propuestas anteriores, declaraciones de capacidades y currículums a la biblioteca de su empresa. Redactar todo escribe cada respuesta en segundo plano a partir de ella, y cada borrador cita los pasajes que usó como [1], [2]."
-  },
-  "rfp.stage.check.h": {
-    "message": "Lea las revisiones en el margen"
-  },
-  "rfp.stage.check.p": {
-    "message": "Cada respuesta se revisa con reglas fijas, no con la IA calificando su propio trabajo: el requisito repetido tal cual, afirmaciones imprecisas, superlativos sin nada que los respalde, relleno, plazos de antigüedad como «en los últimos tres años» y siglas sin desarrollar en su primer uso. Cuando falta un dato real, el borrador indica «Necesita un dato de usted» en lugar de inventarlo."
-  },
-  "rfp.stage.ask.h": {
-    "message": "Resuelva los pocos elementos abiertos"
-  },
-  "rfp.stage.ask.p": {
-    "message": "Unas pocas preguntas piden solo los datos que faltan. Escriba o dicte cada uno y luego elija Guardar y volver a redactar. Sus respuestas se guardan en la biblioteca de su empresa, así que la próxima RFP ya las tiene."
-  },
-  "rfp.stage.export.h": {
-    "message": "Expórtelo"
-  },
-  "rfp.stage.export.p": {
-    "message": "Descargue la matriz de cumplimiento como CSV. Si el documento llegó como archivo de Word, descargue el original del cliente con sus respuestas ya escritas."
-  },
-  "rfp.note.review.name": {
-    "message": "Usted revisa cada respuesta"
-  },
-  "rfp.note.review.desc": {
-    "message": "Los borradores los escribe la IA y pueden contener errores. Las revisiones señalan los puntos débiles, pero usted lee y aprueba cada respuesta antes de enviarla."
-  },
-  "rfp.note.text.name": {
-    "message": "Texto, no escaneos"
-  },
-  "rfp.note.text.desc": {
-    "message": "Un PDF necesita texto seleccionable. Si el suyo es un escaneo, pegue el texto."
-  },
-  "rfp.note.library.name": {
-    "message": "Una biblioteca, no un repositorio de documentos"
-  },
-  "rfp.note.library.desc": {
-    "message": "La biblioteca de la empresa es un lugar donde soltar documentos y una lista de lo que contiene. Todas las personas de su cuenta la comparten, y las respuestas que usted aprueba se añaden a ella."
-  },
-  "rfp.note.deal.name": {
-    "message": "Vinculado al negocio"
-  },
-  "rfp.note.deal.desc": {
-    "message": "Vincule una respuesta a uno de sus negocios para encontrarla desde ese negocio."
-  },
-  "rfp.meta.title": {
-    "message": "Respuesta a licitaciones"
-  },
-  "rfp.meta.description": {
-    "message": "Suba una RFP, una RFI o un formulario propio del cliente. Deal Desk lo divide en cada requisito, redacta respuestas a partir de lo que su empresa ya sabe y las revisa como lo haría un evaluador."
-  },
-  "rfp.title": {
-    "message": "Responda la RFP con lo que su empresa ya sabe."
-  },
-  "rfp.lede": {
-    "message": "Suba una RFP, una RFI o un formulario propio del cliente. Deal Desk lo divide en cada requisito, redacta cada respuesta a partir de sus propuestas anteriores y currículums, la revisa como lo haría un evaluador y solo le pide los datos que faltan."
-  },
-  "rfp.hero.terms": {
-    "message": "La respuesta a licitaciones es un complemento para cualquier plan de pago: $49 al mes."
-  },
-  "rfp.stages.heading": {
-    "message": "En el orden en que usted trabaja"
-  },
-  "rfp.stages.note": {
-    "message": "Desde encontrar la licitación hasta la matriz que entrega con ella."
-  },
-  "rfp.notes.heading": {
-    "message": "Conviene saber antes"
-  },
-  "rfp.price.heading": {
-    "message": "Precio"
-  },
-  "rfp.price.note": {
-    "message": "Un complemento para Starter, Pro o Team."
-  },
-  "rfp.price.desc": {
-    "message": "5 documentos al mes incluidos, luego $10 cada uno. Un documento solo cuenta cuando se lee correctamente. Los socios de diseño lo tienen incluido."
-  },
-  "rfp.price.plans": {
-    "message": "Ver los planes"
-  },
-  "rfp.close.heading": {
-    "message": "Traiga la próxima RFP."
-  },
-  "rfp.close.note": {
-    "message": "Cree su cuenta, elija un plan de pago y añada la respuesta a licitaciones cuando llegue el próximo documento."
-  },
-  "rfp.close.guide": {
-    "message": "Leer la guía paso a paso"
-  },
   "rfp.demo.l1.req": {
     "message": "Describa su enfoque para evaluar los resultados del programa."
   },
@@ -1217,23 +542,11 @@
   "rfp.demo.l3.scored": {
     "message": "Experiencia previa, 30% de la calificación (M.2)"
   },
-  "rfp.demo.l4.req": {
-    "message": "Describa su proceso de aseguramiento de la calidad de los entregables."
-  },
-  "rfp.demo.l4.draft": {
-    "message": "Cada entregable pasa por una revisión entre analistas y luego por la aprobación del gerente del proyecto según los criterios de aceptación."
-  },
   "rfp.demo.l5.req": {
     "message": "Indique si su firma cuenta con un seguro de responsabilidad profesional de al menos $1,000,000."
   },
   "rfp.demo.l5.draft": {
     "message": "Sí. Cobertura de responsabilidad profesional de $2,000,000 por reclamación; se adjunta el certificado."
-  },
-  "rfp.demo.l6.req": {
-    "message": "Presente los currículums del personal clave."
-  },
-  "rfp.demo.l6.draft": {
-    "message": "Los currículums de Dana Whitfield y dos analistas sénior están en el Anexo B."
   },
   "rfp.demo.answer": {
     "message": "Evaluación de Ridgeview Housing, $240,000, mar–nov 2025"
@@ -1253,9 +566,6 @@
   "rfp.demo.required": {
     "message": "Obligatorio"
   },
-  "rfp.demo.aria": {
-    "message": "Una RFP de ejemplo se lee y se divide en seis requisitos, se redacta a partir de la biblioteca de la firma con citas, se señala y se responde un dato faltante, y la matriz de cumplimiento y el documento completado quedan listos para descargar."
-  },
   "rfp.demo.drop": {
     "message": "Suba el documento que necesita responder"
   },
@@ -1270,9 +580,6 @@
   },
   "rfp.demo.reading": {
     "message": "Leyendo…"
-  },
-  "rfp.demo.found": {
-    "message": "6 requisitos"
   },
   "rfp.demo.evalRead": {
     "message": "Lectura del evaluador"
@@ -1312,9 +619,6 @@
   },
   "rfp.demo.save": {
     "message": "Guardar y volver a redactar"
-  },
-  "rfp.demo.tally": {
-    "message": "{n} de 6 respondidos"
   },
   "rfp.demo.exportMatrix": {
     "message": "⤓ Matriz de cumplimiento"
@@ -1535,51 +839,6 @@
   "agents.close.guide": {
     "message": "Lea la guía paso a paso"
   },
-  "howItWorks.agents.heading": {
-    "message": "O empiece desde su agente de IA"
-  },
-  "howItWorks.agents.note": {
-    "message": "Claude Code, Cursor, VS Code con GitHub Copilot, Claude Desktop, o el suyo propio."
-  },
-  "howItWorks.agents.name": {
-    "message": "Pídale la propuesta al agente"
-  },
-  "howItWorks.agents.desc": {
-    "message": "Conecte Deal Desk al agente una vez. Luego pídale la propuesta con palabras sencillas: busca los datos en su biblioteca, los cita, y Deal Desk redacta la propuesta con precios, lista para la misma revisión, firma y sellado."
-  },
-  "howItWorks.agents.link": {
-    "message": "Deal Desk para su agente de IA"
-  },
-  "howItWorks.agents.col": {
-    "message": "Desde Starter"
-  },
-  "pricing.plan.developer": {
-    "message": "Desarrolladores: API, MCP, CLI"
-  },
-  "pricing.developer.heading": {
-    "message": "Desde Starter"
-  },
-  "pricing.developer.note": {
-    "message": "Todos los planes de pago, en la aplicación y desde su agente de IA."
-  },
-  "pricing.developer.desc": {
-    "message": "Conecte su agente de IA a Deal Desk con una clave de API: un servidor MCP remoto, una API REST y la herramienta de línea de comandos dealdesk. Redactar a través de un agente es gratis; una propuesta que envíe a firma cuenta como un negocio enviado, igual que en la aplicación. Desde $9, su agente redacta a partir de la biblioteca real de su empresa, con citas; solo las herramientas de RFP requieren el complemento Respuesta a licitaciones."
-  },
-  "pricing.developer.link": {
-    "message": "Cómo funciona"
-  },
-  "pricing.developer.col": {
-    "message": "Starter, Pro, Team"
-  },
-  "rfp.note.agent.name": {
-    "message": "También desde su agente de IA"
-  },
-  "rfp.note.agent.desc": {
-    "message": "Claude, Cursor o Copilot pueden trabajar la misma respuesta a través de Deal Desk: start_rfp_response sube el documento, get_rfp_requirements lee la matriz y draft_rfp_answer redacta a partir de su biblioteca, con citas."
-  },
-  "rfp.note.agent.link": {
-    "message": "Deal Desk para su agente de IA"
-  },
   "agents.demo.ask": {
     "message": "Redacte una propuesta para Lakeside Dental: 12 meses de mantenimiento del sitio web a $400 al mes más un rediseño de $1,500, a partir del 1 de noviembre"
   },
@@ -1781,33 +1040,6 @@
   "developers.close.agents": {
     "message": "Lo que verá su equipo"
   },
-  "home.caps.5.t": {
-    "message": "Funciona con su IA"
-  },
-  "home.caps.5.d.oauth": {
-    "message": "Úselo desde ChatGPT, Claude, Copilot y más."
-  },
-  "home.caps.5.d": {
-    "message": "Úselo desde Claude, Copilot, Cursor y más."
-  },
-  "home.ai.heading": {
-    "message": "Use Deal Desk desde la IA que ya usa"
-  },
-  "home.ai.names.oauth": {
-    "message": "ChatGPT, Claude, Copilot, Cursor y cualquier agente compatible con MCP."
-  },
-  "home.ai.names": {
-    "message": "Claude, Copilot, Cursor y cualquier agente compatible con MCP."
-  },
-  "home.ai.p": {
-    "message": "Pídale una propuesta a su asistente y la recibirá con sus precios reales y los datos de su empresa, con sus fuentes, lista para firmar."
-  },
-  "home.ai.developers": {
-    "message": "Para desarrolladores"
-  },
-  "pricing.developer.docs": {
-    "message": "Documentación para desarrolladores"
-  },
   "clients.chatgpt.name": {
     "message": "ChatGPT"
   },
@@ -1856,23 +1088,8 @@
   "agents.hero.terms": {
     "message": "Desde $9 al mes, su agente redacta a partir de la biblioteca real de su empresa, con citas."
   },
-  "pricing.plan.library": {
-    "message": "Biblioteca de la empresa, con citas"
-  },
-  "pricing.faq.library.q": {
-    "message": "¿Qué planes incluyen la biblioteca de la empresa?"
-  },
-  "pricing.faq.library.a": {
-    "message": "Todos los planes de pago, desde Starter: la biblioteca de la empresa, los datos que le enseña a Deal Desk y la búsqueda con citas, en la aplicación y desde su agente de IA. El complemento Respuesta a licitaciones añade las respuestas a RFP; no hace falta para la biblioteca."
-  },
-  "pricing.library.desc": {
-    "message": "Biblioteca de la empresa: sus propuestas anteriores, declaraciones de capacidades y los datos que le enseña a Deal Desk, con búsqueda y citas. Los borradores, en la aplicación y desde su agente, se redactan a partir de ella, así que llevan sus datos reales en lugar de datos inventados."
-  },
   "flow.notes": {
     "message": "Recorrí el patio con Maya Torres (propietaria, Harbor & Vine Weddings). Rediseño del césped de ceremonias, fase uno: diseño + instalación $18k, riego e iluminación de caminos $6400. 10% de descuento si firma este mes. Quiere la propuesta para el viernes."
-  },
-  "flow.aria": {
-    "message": "Las notas de una visita con Maya Torres, de Harbor & Vine Weddings, se convierten en una propuesta: diseño e instalación, fase 1, $18,000; riego e iluminación, $6,400; descuento del primer año del 10%, $2,440; total $21,960. Maya Torres la firma y el PDF queda sellado con el identificador de verificación 8H0dmfuGIn1Q."
   },
   "flow.notesTitle": {
     "message": "Redactar a partir de notas"
@@ -1898,20 +1115,8 @@
   "flow.replay": {
     "message": "Repetir"
   },
-  "flow.gif.alt": {
-    "message": "Las notas de una visita se convierten en una propuesta con precios para Harbor & Vine Weddings, con un total de $21,960, firmada por Maya Torres y sellada."
-  },
   "pricing.plan.drives.all": {
     "message": "SharePoint, OneDrive y Google Drive"
-  },
-  "pricing.faq.drives.q": {
-    "message": "¿Deal Desk funciona con SharePoint o Google Drive?"
-  },
-  "pricing.faq.drives.a": {
-    "message": "En Pro y Team. Añada propuestas anteriores y RFP directamente desde SharePoint, OneDrive o Google Drive, y cada documento firmado se guarda en la carpeta que usted elija, en una carpeta por cliente. Deal Desk solo lee los archivos y las carpetas que su equipo añade."
-  },
-  "pricing.plans.enterprise": {
-    "message": "¿Necesita inicio de sesión único, una revisión de seguridad o condiciones a medida?"
   },
   "pricing.enterprise.team": {
     "message": "Todo lo de Team"
@@ -1949,46 +1154,949 @@
   "pricing.enterprise.email": {
     "message": "o escriba a"
   },
-  "pricing.plans.enterprise.link": {
-    "message": "Hable con nosotros"
+  "bids.ex.rfp.tab": {
+    "message": "RFP"
   },
-  "pricing.drives.heading": {
-    "message": "Desde Pro"
+  "bids.ex.rfp.what": {
+    "message": "Una solicitud de propuestas. Ya saben lo que quieren y están eligiendo quién lo hará."
   },
-  "pricing.drives.note": {
-    "message": "Para equipos cuyos documentos ya están en una unidad compartida."
+  "bids.ex.rfp.title": {
+    "message": "Mantenimiento del ayuntamiento"
   },
-  "pricing.drives.desc": {
-    "message": "Añada propuestas anteriores, declaraciones de capacidades y RFP directamente desde SharePoint, OneDrive o Google Drive. Cada documento firmado se guarda en la carpeta que usted elija, en una carpeta por cliente. Deal Desk solo lee los archivos y las carpetas que su equipo añade."
+  "bids.ex.rfp.ask": {
+    "message": "Describa su experiencia en el mantenimiento de edificios públicos."
   },
-  "pricing.drives.col": {
-    "message": "Pro, Team"
+  "bids.ex.rfp.a": {
+    "message": "Nos encargamos del mantenimiento de edificios municipales y del condado desde 2019."
   },
-  "pricing.addon.match.name": {
-    "message": "Búsqueda de licitaciones"
+  "bids.ex.rfp.b": {
+    "message": "El más grande, las oficinas de Mill Street, tiene 120,000 pies cuadrados, y allí atendemos las llamadas urgentes en menos de dos horas."
   },
-  "pricing.addon.match.desc": {
-    "message": "Cada mañana Deal Desk lee las nuevas licitaciones federales y los contratos que están por volver a licitarse, y le muestra los que encajan con el trabajo que su empresa realmente ha hecho y aprovechan sus fortalezas, con los motivos. Compara lo que pide cada aviso, no solo las palabras que usa. Reciba las mejores coincidencias por correo si lo desea, y comience una respuesta con un clic. Pronto llegarán las licitaciones estatales, locales e internacionales."
+  "bids.ex.rfp.s1": {
+    "message": "Lista de proyectos, 2025"
   },
-  "pricing.addon.match.col": {
-    "message": "Incluido en Respuesta a licitaciones"
+  "bids.ex.rfp.s2": {
+    "message": "Propuesta de Mill Street, 2024"
   },
-  "pricing.faq.match.q": {
-    "message": "¿Qué licitaciones encontrará la búsqueda de licitaciones?"
+  "bids.ex.rfp.need": {
+    "message": "Comprobante de seguro"
   },
-  "pricing.faq.match.a": {
-    "message": "Hoy, todos los avisos federales nuevos de EE. UU. en SAM.gov (solicitudes de información, solicitudes y avisos previos) y los contratos federales que terminan en los próximos dos años, para que vea venir una nueva licitación antes de que se publique. Después llegarán los portales estatales y locales que publican sus licitaciones abiertamente, luego las licitaciones internacionales, y podrá reenviar los correos de licitaciones que ya recibe de cualquier portal. La búsqueda de licitaciones es parte del complemento Respuesta a licitaciones."
+  "bids.ex.rfi.tab": {
+    "message": "RFI"
   },
-  "rfp.stage.find.h": {
-    "message": "Encuentre las licitaciones que vale la pena responder"
+  "bids.ex.rfi.what": {
+    "message": "Una solicitud de información. Todavía están planificando y quieren saber quién puede hacer el trabajo."
   },
-  "rfp.stage.find.p": {
-    "message": "La búsqueda de licitaciones lee cada mañana todos los avisos federales nuevos en SAM.gov, y los contratos que están por volver a licitarse, y le muestra los que encajan con su empresa. Compara por significado, no solo por sus palabras: un aviso de “descubrimiento de conocimiento y recuperación de información” llega a una empresa de búsqueda que nunca escribió esas palabras. Cada coincidencia dice por qué, con las palabras del propio aviso, y qué se interpone, como una reserva que usted no tiene. Responder lo trae directamente aquí. Pronto llegarán las licitaciones estatales, locales e internacionales."
+  "bids.ex.rfi.title": {
+    "message": "Servicios de soporte informático"
   },
-  "pricing.faq.meaning.q": {
-    "message": "¿Cómo decide la búsqueda de licitaciones qué encaja?"
+  "bids.ex.rfi.ask": {
+    "message": "¿Qué servicios puede ofrecer su empresa?"
   },
-  "pricing.faq.meaning.a": {
-    "message": "Compara cada aviso con su perfil de licitaciones y los documentos de su biblioteca por significado además de por palabras, así que un aviso escrito con el vocabulario del comprador también le encuentra. Un aviso que solo menciona su tipo de trabajo de pasada, no. Cuando una coincidencia se basa solo en el significado, cita la línea del aviso que pide su tipo de trabajo."
+  "bids.ex.rfi.a": {
+    "message": "Atendemos centros de soporte, gestionamos redes y protegemos los datos de las empresas."
+  },
+  "bids.ex.rfi.b": {
+    "message": "También formamos al personal; lo más reciente, en tres sedes de la Biblioteca Eastside."
+  },
+  "bids.ex.rfi.s1": {
+    "message": "Hoja de servicios"
+  },
+  "bids.ex.rfi.s2": {
+    "message": "Informe de la Biblioteca Eastside, 2025"
+  },
+  "bids.ex.rfi.need": {
+    "message": "Número de empleados"
+  },
+  "bids.ex.grant.tab": {
+    "message": "Subvención"
+  },
+  "bids.ex.grant.what": {
+    "message": "Fondos para un trabajo que usted quiere hacer. Explica la necesidad y cómo usará el dinero."
+  },
+  "bids.ex.grant.title": {
+    "message": "Fondos para formación laboral"
+  },
+  "bids.ex.grant.ask": {
+    "message": "¿A quién servirá el programa?"
+  },
+  "bids.ex.grant.a": {
+    "message": "El programa preparará a 80 adultos para trabajar en oficios cualificados."
+  },
+  "bids.ex.grant.b": {
+    "message": "El piloto del verano pasado tuvo 34 estudiantes, y 31 obtuvieron un certificado."
+  },
+  "bids.ex.grant.s1": {
+    "message": "Plan del programa"
+  },
+  "bids.ex.grant.s2": {
+    "message": "Informe del piloto de verano, 2025"
+  },
+  "bids.ex.grant.need": {
+    "message": "Presupuesto del programa"
+  },
+  "bids.ex.pick": {
+    "message": "Tipo de documento"
+  },
+  "bids.ex.askLabel": {
+    "message": "Lo que preguntan"
+  },
+  "bids.ex.draftLabel": {
+    "message": "Su borrador"
+  },
+  "bids.ex.from": {
+    "message": "Tomado de sus archivos:"
+  },
+  "bids.ex.need": {
+    "message": "Falta que usted aporte:"
+  },
+  "bids.ex.caption": {
+    "message": "Documentos de ejemplo. Todos los nombres y las cifras son inventados."
+  },
+  "finder.always": {
+    "message": "Siempre activo"
+  },
+  "finder.sam": {
+    "message": "Contratos federales"
+  },
+  "finder.sam.m": {
+    "message": "Renovación de la iluminación de un tribunal"
+  },
+  "finder.rebid.name": {
+    "message": "Contratos que volverán a licitarse"
+  },
+  "finder.rebid": {
+    "message": "Antes de que se publiquen"
+  },
+  "finder.rebid.m": {
+    "message": "Mantenimiento eléctrico de un edificio federal"
+  },
+  "finder.esbd": {
+    "message": "Licitaciones del estado de Texas"
+  },
+  "finder.esbd.m": {
+    "message": "Sustitución del generador de una oficina estatal"
+  },
+  "finder.grants": {
+    "message": "Subvenciones federales"
+  },
+  "finder.grants.m": {
+    "message": "Subvención para ahorro de energía en zonas rurales"
+  },
+  "finder.colosseum": {
+    "message": "Desafíos de defensa"
+  },
+  "finder.colosseum.m": {
+    "message": "Desafío de energía portátil para uso en campo"
+  },
+  "finder.diu": {
+    "message": "Prototipos de defensa"
+  },
+  "finder.diu.m": {
+    "message": "Energía de respaldo para bases remotas"
+  },
+  "finder.ends": {
+    "message": "El contrato actual termina en junio."
+  },
+  "finder.due": {
+    "message": "Vence en {n} días."
+  },
+  "finder.where": {
+    "message": "¿Dónde debe buscar?"
+  },
+  "doors.bid.title": {
+    "message": "Nuevas licitaciones para su empresa"
+  },
+  "finder.caption": {
+    "message": "Un ejemplo. Estas licitaciones son inventadas; los sitios son reales."
+  },
+  "due.today": {
+    "message": "Día de entrega"
+  },
+  "due.one": {
+    "message": "1 día"
+  },
+  "due.n": {
+    "message": "{n} días"
+  },
+  "due.subject.today": {
+    "message": "El mantenimiento del ayuntamiento vence hoy"
+  },
+  "due.subject.one": {
+    "message": "El mantenimiento del ayuntamiento vence mañana"
+  },
+  "due.subject.n": {
+    "message": "El mantenimiento del ayuntamiento vence en {n} días"
+  },
+  "due.body.done": {
+    "message": "Todas las respuestas están listas. Léalas una vez más y envíelas."
+  },
+  "due.body.one": {
+    "message": "Falta una respuesta: el comprobante de seguro."
+  },
+  "due.body.n": {
+    "message": "Faltan {n} respuestas que dependen de usted."
+  },
+  "due.count": {
+    "message": "{a} de {b} respondidas"
+  },
+  "due.hint": {
+    "message": "Elija un día para ver el recordatorio que recibe"
+  },
+  "doors.bid.1": {
+    "message": "Iluminación de un tribunal"
+  },
+  "doors.bid.2": {
+    "message": "Generador, oficina estatal"
+  },
+  "doors.bid.3": {
+    "message": "Repavimentación de aparcamiento"
+  },
+  "doors.quote.note": {
+    "message": "Mural en la pared lateral, unos 20 pies. $4,250 con el diseño."
+  },
+  "doors.quote.paper": {
+    "message": "Presupuesto"
+  },
+  "doors.bid.fit": {
+    "message": "Buena opción"
+  },
+  "doors.quote.kind": {
+    "message": "Gestione su negocio"
+  },
+  "doors.quote.h": {
+    "message": "Presupuestos y propuestas"
+  },
+  "doors.quote.p": {
+    "message": "Convierta las notas de una llamada en un presupuesto o propuesta con su logotipo y sus colores. Envíelo para que lo firmen y guarde cada versión en la carpeta de su cliente."
+  },
+  "doors.quote.who": {
+    "message": "Para floristas, muralistas, contratistas y todo el que presupuesta un trabajo."
+  },
+  "site.cta.draft": {
+    "message": "Empezar un borrador gratis"
+  },
+  "doors.bid.kind": {
+    "message": "Haga crecer su negocio"
+  },
+  "doors.bid.h": {
+    "message": "Contratos y subvenciones"
+  },
+  "doors.bid.p": {
+    "message": "Descubra oportunidades que encajan con su negocio. Use su trabajo anterior para redactar respuestas a solicitudes de propuestas (RFP) y RFI."
+  },
+  "doors.bid.who": {
+    "message": "Para empresas que licitan, desde un estudio de dos personas hasta un equipo completo de propuestas."
+  },
+  "doors.bid.cta": {
+    "message": "Descubrir oportunidades"
+  },
+  "flow.stage.1": {
+    "message": "Usted describe el trabajo"
+  },
+  "flow.stage.2": {
+    "message": "Se escribe su presupuesto"
+  },
+  "flow.stage.3": {
+    "message": "Su cliente firma"
+  },
+  "flow.stage.4": {
+    "message": "Queda sellado y guardado"
+  },
+  "flow.stage.4.col": {
+    "message": "para siempre"
+  },
+  "flow.aria2": {
+    "message": "Las notas de una visita con Maya Torres, de Harbor & Vine Weddings, se convierten en una propuesta: diseño e instalación, fase 1, $18,000; riego e iluminación, $6,400; un descuento del 10% de $2,440 por firmar este mes; total $21,960. Maya Torres la firma y el PDF queda sellado con el código de verificación 8H0dmfuGIn1Q."
+  },
+  "flow.doc.title": {
+    "message": "Propuesta"
+  },
+  "flow.doc.price": {
+    "message": "Precio"
+  },
+  "flow.doc.line1": {
+    "message": "Diseño e instalación, fase uno"
+  },
+  "flow.doc.discount": {
+    "message": "Descuento por firmar este mes (10%)"
+  },
+  "flow.doc.signature": {
+    "message": "Firma"
+  },
+  "flow.doc.signed": {
+    "message": "Firmada"
+  },
+  "flow.doc.sealed": {
+    "message": "Sellada. Verifique una copia con el código"
+  },
+  "trade.muralist.1": {
+    "message": "Diseño del mural"
+  },
+  "trade.muralist.2": {
+    "message": "Pintura, pared lateral"
+  },
+  "trade.muralist.3": {
+    "message": "Sellado protector"
+  },
+  "seal.bad": {
+    "message": "Esta no es la copia firmada. Se cambió después de la firma."
+  },
+  "seal.ok": {
+    "message": "Coincide con la copia firmada."
+  },
+  "seal.restore": {
+    "message": "Restaurar el precio"
+  },
+  "seal.change": {
+    "message": "Pruebe a cambiar el precio"
+  },
+  "site.signature.caption": {
+    "message": "Su cliente firma aquí"
+  },
+  "trade.muralist": {
+    "message": "Muralista"
+  },
+  "trade.muralist.say": {
+    "message": "Mural en la pared lateral del café, unos 20 pies. $600 por el diseño, $3,400 por pintarlo y $250 por sellarlo."
+  },
+  "trade.florist": {
+    "message": "Florista"
+  },
+  "trade.florist.say": {
+    "message": "Boda en mayo. Ramo de novia $220, doce centros de mesa a $85, flores para el arco $640, entrega y montaje $150."
+  },
+  "trade.florist.1": {
+    "message": "Ramo de novia"
+  },
+  "trade.florist.2": {
+    "message": "Centros de mesa, 12 a $85"
+  },
+  "trade.florist.3": {
+    "message": "Flores para el arco"
+  },
+  "trade.florist.4": {
+    "message": "Entrega y montaje"
+  },
+  "trade.contractor": {
+    "message": "Contratista"
+  },
+  "trade.contractor.say": {
+    "message": "Cambiar la terraza de madera de atrás, 14 por 20. Materiales $3,900, mano de obra $4,200, y nos llevamos la vieja por $350."
+  },
+  "trade.contractor.1": {
+    "message": "Materiales de la terraza"
+  },
+  "trade.contractor.2": {
+    "message": "Mano de obra"
+  },
+  "trade.contractor.3": {
+    "message": "Retiro de la terraza vieja"
+  },
+  "trade.photographer": {
+    "message": "Fotógrafo"
+  },
+  "trade.photographer.say": {
+    "message": "Sesión familiar el sábado, noventa minutos, $350. Quieren el álbum por $180 y dos impresiones grandes a $40."
+  },
+  "trade.photographer.1": {
+    "message": "Sesión familiar, 90 minutos"
+  },
+  "trade.photographer.2": {
+    "message": "Álbum"
+  },
+  "trade.photographer.3": {
+    "message": "Impresiones grandes, 2 a $40"
+  },
+  "trade.caterer": {
+    "message": "Servicio de comidas"
+  },
+  "trade.caterer.say": {
+    "message": "Comida para 60 a $24 por persona, dos camareros a $180 cada uno y $220 por el alquiler del equipo."
+  },
+  "trade.caterer.1": {
+    "message": "Comida, 60 a $24"
+  },
+  "trade.caterer.2": {
+    "message": "Camareros, 2 a $180"
+  },
+  "trade.caterer.3": {
+    "message": "Alquiler de equipo"
+  },
+  "trade.pick": {
+    "message": "Elija su oficio"
+  },
+  "trade.iam": {
+    "message": "Mi oficio:"
+  },
+  "trade.said": {
+    "message": "Lo que usted dice"
+  },
+  "trade.sign": {
+    "message": "Toque para firmar como cliente"
+  },
+  "trade.signed": {
+    "message": "Firmado. Los dos reciben una copia."
+  },
+  "trade.unsigned": {
+    "message": "Esperando la firma"
+  },
+  "trade.caption": {
+    "message": "Negocios y precios de ejemplo. Los suyos llevarán su logotipo y sus colores."
+  },
+  "faq.start.q": {
+    "message": "¿Qué necesito para empezar?"
+  },
+  "faq.start.a": {
+    "message": "El nombre de su empresa, su logotipo y un trabajo que presupuestar. Puede empezar con notas sueltas: frases a medias y “unos 18 mil por la primera parte” sirven."
+  },
+  "faq.talk.q": {
+    "message": "¿Puedo hablar en lugar de escribir?"
+  },
+  "faq.talk.a": {
+    "message": "Sí. Pulse el micrófono y describa el trabajo. Funciona en su móvil, sin instalar nada."
+  },
+  "faq.price.q": {
+    "message": "¿Pone los precios por mí?"
+  },
+  "faq.price.a": {
+    "message": "No. Usted pone el precio. Deal Desk coloca sus números donde van y los suma. Revise cada cifra antes de enviar."
+  },
+  "faq.branding.a": {
+    "message": "Sí, en todos los planes, incluido el gratuito. Su logotipo, sus colores y sus condiciones van en el documento y en el correo que lo entrega."
+  },
+  "faq.sign.q": {
+    "message": "¿Cómo firma mi cliente?"
+  },
+  "faq.sign.a": {
+    "message": "En persona, en su móvil o tablet. O por correo: recibe un enlace privado que funciona una vez y dura 72 horas. No necesita una cuenta."
+  },
+  "faq.legal.q": {
+    "message": "¿Qué tan sólida es la firma?"
+  },
+  "faq.legal.a": {
+    "message": "Cada documento firmado registra quién firmó, cuándo y cómo se identificó, y cualquier cambio posterior se puede detectar. Para un trato muy grande, o uno que podría terminar en disputa, use un servicio neutral de firma electrónica y consulte a un abogado."
+  },
+  "faq.legal.link": {
+    "message": "Cómo funciona la firma"
+  },
+  "faq.folders.q": {
+    "message": "¿Dónde quedan mis presupuestos anteriores?"
+  },
+  "faq.folders.a": {
+    "message": "En una carpeta por cliente, con las versiones anteriores. En Pro y Team, los documentos firmados también se pueden guardar en su SharePoint, OneDrive o Google Drive."
+  },
+  "faq.spanish.q": {
+    "message": "¿Puedo enviar un presupuesto en español?"
+  },
+  "faq.spanish.a": {
+    "message": "Sí. Todos los planes permiten crear documentos en inglés o español."
+  },
+  "rfp.meta.title2": {
+    "message": "RFP, RFI y subvenciones"
+  },
+  "faq.words.q": {
+    "message": "¿Qué son las RFP y las RFI?"
+  },
+  "faq.words.a": {
+    "message": "Una RFP es una solicitud de propuestas: un comprador describe un trabajo y pide ofertas. Una RFI es una solicitud de información: el comprador todavía está planificando y quiere saber quién podría hacerlo."
+  },
+  "faq.where.q": {
+    "message": "¿Dónde busca oportunidades Deal Desk?"
+  },
+  "faq.where.a": {
+    "message": "En SAM.gov, en los contratos federales que volverán a licitarse y en las licitaciones del estado de Texas. También puede activar Grants.gov, GoColosseum y la Defense Innovation Unit, y reenviar alertas de cualquier otro sitio."
+  },
+  "faq.fit.q": {
+    "message": "¿Cómo sabe qué encaja con mi empresa?"
+  },
+  "faq.fit.a": {
+    "message": "Compara cada publicación con el trabajo que usted dice que hace y con los documentos que añadió. Se fija en el significado, así que una publicación con otras palabras también puede llegarle. Cada resultado explica por qué se eligió."
+  },
+  "faq.grants.q": {
+    "message": "¿Ayuda con las subvenciones?"
+  },
+  "faq.grants.a": {
+    "message": "Sí. Active Grants.gov para ver las subvenciones federales que las empresas pueden solicitar y redacte sus respuestas igual que en una licitación. También puede subir una solicitud de subvención que haya encontrado por su cuenta."
+  },
+  "faq.voice.q": {
+    "message": "¿Va a sonar como si lo hubiera escrito una IA?"
+  },
+  "faq.voice.a": {
+    "message": "Redacta a partir de sus propuestas anteriores y de lo que usted le ha contado, y luego señala el relleno, las afirmaciones vagas y las palabras grandes sin respaldo. Puede editar cada línea."
+  },
+  "faq.invent.q": {
+    "message": "¿Y si no sabe algo?"
+  },
+  "faq.invent.a": {
+    "message": "Marca lo que falta y le pregunta. Su respuesta se guarda para la próxima vez. Los borradores pueden tener errores, así que lea cada uno antes de enviarlo."
+  },
+  "faq.remind.q": {
+    "message": "¿Me recuerda las fechas límite?"
+  },
+  "faq.remind.a": {
+    "message": "Sí, por correo: 14, 7, 3 y 1 día antes de la fecha límite, y la mañana en que vence. Si la fecha del documento no está clara, Deal Desk le pide que la indique."
+  },
+  "faq.submit.q": {
+    "message": "¿Presenta la oferta por mí?"
+  },
+  "faq.submit.a": {
+    "message": "No. Usted descarga la respuesta terminada y la envía como lo pide el comprador. Después la marca como presentada y Deal Desk guarda una copia de lo que envió."
+  },
+  "faq.files.q": {
+    "message": "¿Qué tipos de archivo puedo subir?"
+  },
+  "faq.files.a": {
+    "message": "Archivos PDF y Word, o texto pegado, de hasta unas 100 páginas."
+  },
+  "faq.secret.q": {
+    "message": "¿Puedo usarlo para trabajo clasificado o controlado?"
+  },
+  "faq.secret.a": {
+    "message": "No. No suba información clasificada, información no clasificada controlada (CUI) ni nada sujeto a las normas de exportación ITAR o EAR."
+  },
+  "faq.security.link": {
+    "message": "Lea sobre la seguridad"
+  },
+  "faq.group.account": {
+    "message": "Cuenta, facturación y privacidad"
+  },
+  "faq.card.q": {
+    "message": "¿De verdad es gratis empezar?"
+  },
+  "faq.card.a": {
+    "message": "Sí. Redactar es gratis, y puede enviar tres negocios al mes sin tarjeta."
+  },
+  "faq.counts.a": {
+    "message": "Un presupuesto, propuesta o contrato cuenta cuando lo envía para firmar, o cuando lo marca como enviado o firmado. Los borradores y los cambios son gratis, y volver a enviar el mismo no cuenta dos veces."
+  },
+  "faq.cancel.q": {
+    "message": "¿Puedo cancelar o cambiar de plan?"
+  },
+  "faq.cancel.a": {
+    "message": "Cuando quiera, sin cargo. Si cancela o baja de plan, el actual sigue hasta el final del mes que ya pagó. Si sube de plan, el cambio es inmediato."
+  },
+  "faq.own.q": {
+    "message": "¿De quién es lo que yo subo?"
+  },
+  "faq.own.a": {
+    "message": "Suyo. Lo usamos solo para prestarle el servicio de Deal Desk. No lo vendemos ni entrenamos IA con él."
+  },
+  "faq.privacy.link": {
+    "message": "Política de privacidad"
+  },
+  "faq.safe.q": {
+    "message": "¿Dónde se guarda mi información?"
+  },
+  "faq.safe.a": {
+    "message": "En Estados Unidos, en Amazon Web Services. Está cifrada cuando se guarda y cuando viaja."
+  },
+  "faq.agent.q": {
+    "message": "¿Funciona con mi asistente de IA?"
+  },
+  "faq.agent.a": {
+    "message": "En todos los planes de pago. Conecte un asistente como Claude y pídale una propuesta con sus propias palabras."
+  },
+  "faq.lucenia.q": {
+    "message": "¿Qué significa “Con tecnología de Lucenia”?"
+  },
+  "faq.lucenia.a": {
+    "message": "Lucenia es una empresa aparte. Hace la tecnología de búsqueda que Deal Desk usa para encontrar el pasaje correcto en sus documentos."
+  },
+  "contact.title2": {
+    "message": "Cuéntenos sobre su trabajo."
+  },
+  "contact.lede2": {
+    "message": "Pregunte por los precios, si Deal Desk sirve para su oficio, o cómo encontrar y responder licitaciones. Le responderá una persona."
+  },
+  "faq.meta.title": {
+    "message": "Preguntas y respuestas"
+  },
+  "faq.meta.description": {
+    "message": "Presupuestos, firmas, licitaciones, subvenciones, facturación y privacidad: respuestas sobre Deal Desk en palabras sencillas."
+  },
+  "faq.search": {
+    "message": "Buscar en las preguntas"
+  },
+  "faq.placeholder": {
+    "message": "Pruebe con “firma” o “subvenciones”"
+  },
+  "faq.count.one": {
+    "message": "1 respuesta"
+  },
+  "faq.count.n": {
+    "message": "{n} respuestas"
+  },
+  "faq.close.h": {
+    "message": "¿No lo encontró?"
+  },
+  "story.close.p": {
+    "message": "Leemos todos los mensajes, y le responde una persona."
+  },
+  "faq.h1": {
+    "message": "¿Cómo podemos ayudarle?"
+  },
+  "faq.none": {
+    "message": "Ninguna respuesta tiene esas palabras."
+  },
+  "faq.clear": {
+    "message": "Ver todas las preguntas"
+  },
+  "faq.or": {
+    "message": "o"
+  },
+  "faq.ask": {
+    "message": "pregúntenos directamente"
+  },
+  "home.watch.pick": {
+    "message": "Elija una demostración"
+  },
+  "home.meta.description2": {
+    "message": "Convierta las notas de una llamada en un presupuesto firmado, o encuentre y responda a su próximo contrato. Deal Desk se ocupa del papeleo para que usted vuelva a su trabajo."
+  },
+  "home.close.note2": {
+    "message": "Pruébelo con el último trabajo que presupuestó. Sin tarjeta."
+  },
+  "home.watch.h": {
+    "message": "Vea cómo el papeleo se hace solo"
+  },
+  "home.watch.p": {
+    "message": "Usted lo revisa, cambia lo que quiera y decide cuándo se envía."
+  },
+  "home.watch.quote": {
+    "message": "Escribir un presupuesto"
+  },
+  "home.watch.bid": {
+    "message": "Responder a una solicitud de propuestas"
+  },
+  "home.h1.a": {
+    "message": "Deal Desk hace dos cosas."
+  },
+  "home.h1.b": {
+    "message": "Simplifica el trabajo que tiene."
+  },
+  "home.trust.1.h": {
+    "message": "Usted tiene la última palabra"
+  },
+  "home.trust.1.p": {
+    "message": "Nada le llega a un cliente hasta que usted lo lee y lo envía."
+  },
+  "home.trust.2.h": {
+    "message": "Se ve como su negocio"
+  },
+  "home.trust.2.p": {
+    "message": "Su logotipo, sus colores y sus precios, en el documento y en el correo que lo lleva."
+  },
+  "home.trust.3.h": {
+    "message": "Sus archivos siguen siendo suyos"
+  },
+  "home.trust.3.p": {
+    "message": "No los vendemos ni los usamos para entrenar IA."
+  },
+  "home.story.h": {
+    "message": "Hecho para gente con trabajo de verdad"
+  },
+  "home.story.p": {
+    "message": "Usted acordó el precio de pie en el jardín del cliente. Las dos horas siguientes no deberían irse en pasarlo a limpio."
+  },
+  "home.story.link": {
+    "message": "Lea nuestra historia"
+  },
+  "story.meta.title": {
+    "message": "Nuestra historia"
+  },
+  "story.meta.description": {
+    "message": "Por qué creamos Deal Desk y para quién es."
+  },
+  "story.close.h": {
+    "message": "Cuéntenos sobre su trabajo."
+  },
+  "story.h1.a": {
+    "message": "Usted ya hizo lo difícil."
+  },
+  "story.h1.b": {
+    "message": "Escribirlo no debería tardar más."
+  },
+  "story.p1": {
+    "message": "Pregúntele a quien presupuesta trabajos para vivir en qué se le va el tiempo. No dirá que en decidir el precio. Eso lo resolvió de pie en el jardín del cliente."
+  },
+  "story.p2": {
+    "message": "Son las dos horas de después. Abrir la propuesta del trimestre pasado. Borrar el nombre del cliente anterior. Pasar a limpio unas notas que en su momento se entendían."
+  },
+  "story.p3": {
+    "message": "Para entonces ya es viernes, y un cliente que el martes estaba listo para decir que sí ha tenido tres días para llamar a otro."
+  },
+  "story.p4": {
+    "message": "Por eso creamos un escritorio que empieza con lo que usted ya tiene y le devuelve la tarde."
+  },
+  "story.role": {
+    "message": "Cofundadora y directora ejecutiva"
+  },
+  "story.mark.h": {
+    "message": "Dos lados, un escritorio"
+  },
+  "story.mark.p": {
+    "message": "El color baya es para los clientes que ya tiene. El azul marino, para los contratos que quiere. La mayoría de los negocios necesita ambos, y por eso nuestro logotipo son las dos mitades de una D."
+  },
+  "pricing.plan.assistant": {
+    "message": "Funciona con su asistente de IA"
+  },
+  "pricing.plan.remembers": {
+    "message": "Redacta a partir de sus documentos anteriores"
+  },
+  "pricing.h1.a": {
+    "message": "Gratis para empezar."
+  },
+  "pricing.h1.b": {
+    "message": "Justo cuando crece."
+  },
+  "pricing.lede2": {
+    "message": "Escriba todos los borradores que quiera y envíe tres al mes gratis. Los planes de pago empiezan en $9."
+  },
+  "pricing.every": {
+    "message": "Todos los planes incluyen redacción con IA, firmas, su propia marca y documentos en inglés o español."
+  },
+  "pricing.bids.h": {
+    "message": "Añada oportunidades de contratos"
+  },
+  "pricing.bids.p": {
+    "message": "Licitaciones y subvenciones que encajan con usted por correo, respuestas redactadas y recordatorios de fechas límite. Se añade a cualquier plan de pago."
+  },
+  "pricing.bids.std": {
+    "message": "3 respuestas al mes, luego $39 cada una. O $990 por el año."
+  },
+  "pricing.bids.pro": {
+    "message": "10 respuestas al mes, luego $35 cada una. O $2,990 por el año."
+  },
+  "pricing.bids.note": {
+    "message": "Una respuesta es un documento que usted contesta, sin importar cuántos borradores haga."
+  },
+  "pricing.allFaq": {
+    "message": "Ver todas las preguntas"
+  },
+  "quotes.step.1.h": {
+    "message": "Cuéntele del trabajo"
+  },
+  "quotes.step.1.p": {
+    "message": "Escriba unas notas, pegue un correo o dígalo en voz alta de camino a casa."
+  },
+  "quotes.step.2.h": {
+    "message": "Revíselo"
+  },
+  "quotes.step.2.p": {
+    "message": "Recibe un presupuesto terminado con su logotipo y sus precios. Cambie lo que quiera."
+  },
+  "quotes.step.3.h": {
+    "message": "Obtenga la firma"
+  },
+  "quotes.step.3.p": {
+    "message": "Deje su móvil o envíe un enlace por correo. Firman con el dedo."
+  },
+  "quotes.with.1.h": {
+    "message": "Una carpeta por cliente"
+  },
+  "quotes.with.1.p": {
+    "message": "Cada presupuesto, contrato y versión anterior, guardados con el nombre del cliente."
+  },
+  "quotes.with.2.h": {
+    "message": "Su imagen, una sola vez"
+  },
+  "quotes.with.2.p": {
+    "message": "Añada su logotipo, colores y condiciones una vez. Todos los documentos siguientes los llevan."
+  },
+  "quotes.with.3.h": {
+    "message": "Inglés o español"
+  },
+  "quotes.with.3.p": {
+    "message": "Envíe cada documento en el idioma que prefiera su cliente."
+  },
+  "quotes.with.4.h": {
+    "message": "Fotos y bocetos"
+  },
+  "quotes.with.4.p": {
+    "message": "Ponga una foto del lugar o del diseño en la misma propuesta."
+  },
+  "quotes.meta.title": {
+    "message": "Presupuestos y propuestas"
+  },
+  "quotes.meta.description": {
+    "message": "Diga de qué se trata el trabajo. Deal Desk lo convierte en un presupuesto con su logotipo y sus precios, listo para que su cliente lo firme."
+  },
+  "quotes.close.h": {
+    "message": "Pruébelo con el último trabajo que presupuestó."
+  },
+  "quotes.close.p": {
+    "message": "Redactar es gratis, y puede enviar tres al mes sin pagar."
+  },
+  "quotes.h1.a": {
+    "message": "Usted hace el trabajo."
+  },
+  "quotes.h1.b": {
+    "message": "Nosotros lo escribimos."
+  },
+  "quotes.lede": {
+    "message": "Diga de qué se trata el trabajo. Deal Desk lo convierte en un presupuesto con su logotipo y sus precios, listo para que su cliente lo firme."
+  },
+  "quotes.flow.h": {
+    "message": "Un trabajo, de las notas a la firma"
+  },
+  "quotes.seal.h": {
+    "message": "Si alguien lo cambia, usted lo sabrá"
+  },
+  "quotes.seal.p": {
+    "message": "Una vez firmado, el presupuesto queda sellado. Usted y su cliente pueden comprobar que una copia es la verdadera, y ver quién lo firmó y cuándo."
+  },
+  "quotes.with.h": {
+    "message": "También en su escritorio"
+  },
+  "quotes.faq": {
+    "message": "¿Tiene alguna duda?"
+  },
+  "quotes.faq.link": {
+    "message": "Vea las preguntas frecuentes"
+  },
+  "rfp.meta.description2": {
+    "message": "Encuentre contratos y subvenciones que encajan con su empresa, redacte la respuesta a partir de su trabajo anterior y reciba un recordatorio antes de cada fecha límite."
+  },
+  "rfp.close.h2": {
+    "message": "Traiga su próxima fecha límite."
+  },
+  "rfp.close.p2": {
+    "message": "Cree una cuenta gratis y añada RFP Responder cuando esté listo para licitar."
+  },
+  "rfp.h1.a": {
+    "message": "Encuentre la oportunidad adecuada."
+  },
+  "rfp.h1.b": {
+    "message": "Presente su mejor argumento."
+  },
+  "rfp.lede2": {
+    "message": "Redacte ofertas y solicitudes de subvención con su propia voz. Deal Desk sigue su avance y le avisa cuando se acercan las fechas límite."
+  },
+  "rfp.find.h": {
+    "message": "Encuentre una oportunidad"
+  },
+  "rfp.find.p": {
+    "message": "Cada mañana Deal Desk lee las publicaciones nuevas y elige las que encajan con el trabajo que usted hace. Recíbalas por correo, cada una con su motivo."
+  },
+  "rfp.find.p2": {
+    "message": "¿Ya recibe alertas de otro sitio? Reenvíelas y se suman a la lista."
+  },
+  "rfp.draft.h": {
+    "message": "Redacte su respuesta"
+  },
+  "rfp.draft.p": {
+    "message": "Suba el documento. Deal Desk enumera todo lo que pide y redacta cada respuesta a partir de sus propias propuestas y currículums."
+  },
+  "rfp.draft.p2": {
+    "message": "Señala las frases vacías y las afirmaciones sin respaldo, para que la respuesta suene a usted y no a una IA. Cuando falta un dato, se lo pregunta. No lo inventa."
+  },
+  "rfp.track.h": {
+    "message": "Mantenga el rumbo"
+  },
+  "rfp.track.p": {
+    "message": "Sepa qué está completo, qué falta y cuándo vence. Los recordatorios llegan por correo dos semanas, una semana, tres días y un día antes, y otra vez esa mañana."
+  },
+  "rfp.solo.h": {
+    "message": "Si licita por su cuenta"
+  },
+  "rfp.solo.p": {
+    "message": "Añada RFP Responder a cualquier plan de pago. Empieza en $99 al mes e incluye tres respuestas."
+  },
+  "rfp.team.h": {
+    "message": "Si licita en equipo"
+  },
+  "rfp.team.p": {
+    "message": "Para empresas que responden solicitudes todos los meses: un contrato anual, una factura y lugar para todos los que trabajan en la oferta."
+  },
+  "faq.over.a": {
+    "message": "En un plan de pago, nada se detiene. Cada negocio adicional va en su próxima factura: $0.50 en Starter, $0.25 en Pro o $0.10 en Team. En el plan gratuito, elige un plan para seguir enviando."
+  },
+  "rfp.demo.found4": {
+    "message": "4 cosas por responder"
+  },
+  "rfp.demo.tally4": {
+    "message": "{n} de 4 respondidas"
+  },
+  "rfp.demo.aria4": {
+    "message": "Una RFP de ejemplo se lee y se divide en cuatro requisitos, se redacta a partir de la biblioteca de la firma con citas, se señala y se responde un dato faltante, y la matriz de cumplimiento y el documento completado quedan listos para descargar."
+  },
+  "story.photo.painting": {
+    "message": "Maria en una escalera, pintando la fachada de piedra de una casa"
+  },
+  "doors.quote.p2": {
+    "message": "Cree, envíe, firme y organice los documentos de sus clientes."
+  },
+  "doors.bid.p2": {
+    "message": "Descubra oportunidades, redacte respuestas y controle los plazos."
+  },
+  "home.meta.title4": {
+    "message": "Simplifique el trabajo que tiene. Encuentre el trabajo que quiere."
+  },
+  "home.h1.c": {
+    "message": "Encuentra el trabajo que quiere."
+  },
+  "home.lede": {
+    "message": "Un escritorio virtual organizado para sus clientes, sus documentos y su próxima gran oportunidad."
+  },
+  "home.close.a": {
+    "message": "Un escritorio virtual. Todo organizado."
+  },
+  "home.close.b": {
+    "message": "Recupere su tiempo."
+  },
+  "doors.quote.from": {
+    "message": "De la conversación al acuerdo firmado."
+  },
+  "doors.bid.from": {
+    "message": "De encontrar la oportunidad a solicitarla."
+  },
+  "doors.quote.cta": {
+    "message": "Crear mi primer borrador"
+  },
+  "doors.quote.fine": {
+    "message": "Redactar es gratis. Sin tarjeta de crédito."
+  },
+  "doors.bid.fine": {
+    "message": "Su próxima oportunidad ya podría estar esperándole."
+  },
+  "doors.quote.do.1": {
+    "message": "Convierta conversaciones y notas en presupuestos y propuestas profesionales."
+  },
+  "doors.quote.do.2": {
+    "message": "Personalice todo con su logotipo y sus colores."
+  },
+  "doors.quote.do.3": {
+    "message": "Añada sus precios, descuentos, impuestos y condiciones de pago."
+  },
+  "doors.quote.do.4": {
+    "message": "Reciba firmas electrónicas desde cualquier dispositivo."
+  },
+  "doors.quote.do.5": {
+    "message": "Mantenga borradores y documentos firmados organizados por cliente."
+  },
+  "doors.quote.do.6": {
+    "message": "Cree documentos en inglés o en español."
+  },
+  "doors.bid.do.1": {
+    "message": "Descubra contratos del gobierno que encajan con su negocio."
+  },
+  "doors.bid.do.2": {
+    "message": "Reciba nuevas oportunidades directamente en su correo."
+  },
+  "doors.bid.do.3": {
+    "message": "Reciba ayuda con RFP, RFI y solicitudes de subvenciones."
+  },
+  "doors.bid.do.4": {
+    "message": "Convierta su trabajo anterior en respuestas que suenan a usted."
+  },
+  "doors.bid.do.5": {
+    "message": "Identifique los requisitos y la información que falta."
+  },
+  "doors.bid.do.6": {
+    "message": "Siga su avance y las próximas fechas límite."
+  },
+  "doors.bid.do.7": {
+    "message": "Reciba recordatorios automáticos antes de cada fecha límite."
   }
 }

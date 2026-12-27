@@ -15,12 +15,12 @@ const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
 // `es-ES` is Spain's, at /es-ES. They share most wording; where Spain differs it is said here.
 const ES_ES = LOCALE === 'es-ES';
 const ES = LOCALE === 'es' || ES_ES;
-const TAGLINE = ES ? 'Conversaciones que se convierten en negocios.' : 'Conversations in. Deals out.';
+const TAGLINE = ES ? 'Simplifique el trabajo que tiene. Encuentre el trabajo que quiere.' : 'Simplify the work you have. Find the work you want.';
 const DESCRIPTION = ES_ES
-  ? 'Convierta una llamada, una transcripción o unas pocas notas en una propuesta con precios y con su marca que su cliente puede firmar en el momento. Hecho para quienes presupuestan el trabajo.'
+  ? 'Convierta las notas de una llamada en un presupuesto firmado, o encuentre y responda a su próximo contrato. Deal Desk se ocupa del papeleo.'
   : ES
-  ? 'Convierta una llamada, una transcripción o unas pocas notas en una propuesta con precios y con su marca que su cliente puede firmar en el momento. Hecho para quienes cotizan el trabajo.'
-  : 'Turn a call, a transcript, or a few notes into a priced, branded proposal your customer can sign on the spot. Built for the people who actually quote the work.';
+  ? 'Convierta las notas de una llamada en una cotización firmada, o encuentre y responda a su próximo contrato. Deal Desk se ocupa del papeleo.'
+  : 'Turn call notes into a signed quote, or find and answer your next contract. Deal Desk handles the paperwork.';
 const OFFER = ES
   ? 'Redactar es gratis. Pague solo cuando envíe un negocio.'
   : 'Free to draft. Pay only when you send a deal.';
@@ -60,7 +60,8 @@ const config: Config = {
     {tagName: 'meta', attributes: {property: 'og:type', content: 'website'}},
     {tagName: 'meta', attributes: {property: 'og:site_name', content: 'Deal Desk Studio'}},
     {tagName: 'meta', attributes: {name: 'twitter:card', content: 'summary_large_image'}},
-    {tagName: 'meta', attributes: {name: 'theme-color', content: '#0B1F3A'}},
+    {tagName: 'meta', attributes: {name: 'theme-color', content: '#faf9f4'}},
+    {tagName: 'link', attributes: {rel: 'icon', type: 'image/svg+xml', href: '/img/favicon.svg'}},
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/favicon.png'}},
     {
       tagName: 'script',
@@ -135,19 +136,20 @@ const config: Config = {
       {
         name: 'keywords',
         content:
-          'proposal software, quoting software, e-signature, small business proposals, estimate software, MCP server, AI agent proposals',
+          'quote software, proposal software, e-signature, small business proposals, estimate software, RFP response software, government contracts, grant applications',
       },
     ],
-    colorMode: {defaultMode: 'light', respectPrefersColorScheme: true},
+    // One look, on purpose: ivory, berry and navy are the brand.
+    colorMode: {defaultMode: 'light', disableSwitch: true, respectPrefersColorScheme: false},
     navbar: {
       title: 'Deal Desk',
-      logo: {alt: 'Deal Desk Studio', src: 'img/logo.png'},
+      logo: {alt: 'Deal Desk Studio', src: 'img/logo.svg', width: 24, height: 25},
       items: [
-        {to: '/how-it-works', label: 'How it works', position: 'left'},
+        {to: '/quotes', label: 'Quotes & proposals', position: 'left'},
+        {to: '/rfp', label: 'Contracts & grants', position: 'left'},
         {to: '/pricing', label: 'Pricing', position: 'left'},
-        {to: '/developers', label: 'Developers', position: 'left'},
-        {to: '/help/intro', label: 'Help', position: 'left'},
-        {to: '/blog', label: 'Blog', position: 'left'},
+        {to: '/our-story', label: 'Our story', position: 'left'},
+        {to: '/faq', label: 'FAQ', position: 'left'},
         {type: 'localeDropdown', position: 'right'},
         {href: `${APP}/login`, label: 'Sign in', position: 'right'},
         {
@@ -159,29 +161,31 @@ const config: Config = {
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       links: [
         {
           title: 'Product',
           items: [
-            {label: 'How it works', to: '/how-it-works'},
+            {label: 'Quotes & proposals', to: '/quotes'},
+            {label: 'Contracts & grants', to: '/rfp'},
             {label: 'Pricing', to: '/pricing'},
-            {label: 'Answering RFPs', to: '/rfp'},
-            {label: 'Use with your AI agent', to: '/agents'},
-            {label: 'Developers', to: '/developers'},
             {label: 'Sign in', href: `${APP}/login`},
           ],
         },
         {
           title: 'Learn',
           items: [
+            {label: 'FAQ', to: '/faq'},
             {label: 'Help', to: '/help/intro'},
             {label: 'Blog', to: '/blog'},
+            {label: 'Use with your AI assistant', to: '/agents'},
+            {label: 'Developers', to: '/developers'},
           ],
         },
         {
           title: 'Company',
           items: [
+            {label: 'Our story', to: '/our-story'},
             {label: 'Contact', to: '/contact'},
             {label: 'Privacy', to: '/legal/privacy'},
             {label: 'Terms', to: '/legal/terms'},

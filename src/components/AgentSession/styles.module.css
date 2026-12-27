@@ -30,12 +30,11 @@
   background: var(--slab);
   color: var(--on-slab);
   border: 1px solid var(--slab);
-  font-family: var(--mono);
+  font-family: var(--code);
   font-size: 0.78rem;
   line-height: 1.55;
   min-width: 0;
 }
-[data-theme='dark'] .term { border-color: var(--rule); background: #081422; }
 .termBar {
   display: flex;
   justify-content: space-between;
@@ -47,7 +46,7 @@
   font-weight: 600;
   color: rgba(238, 242, 246, 0.82);
 }
-.termPath { font-family: var(--mono); font-weight: 400; color: rgba(238, 242, 246, 0.5); }
+.termPath { font-family: var(--code); font-weight: 400; color: rgba(238, 242, 246, 0.5); }
 .termBody {
   padding: 12px 14px 14px;
   display: grid;
@@ -68,7 +67,7 @@
   font-size: 0.86rem;
   line-height: 1.45;
 }
-.ask .ps { font-family: var(--mono); }
+.ask .ps { font-family: var(--code); }
 .call, .reply { display: grid; grid-template-columns: 1.1em minmax(0, 1fr); }
 .call b { font-weight: 500; color: #fff; }
 .reply { font-family: var(--sans); font-size: 0.86rem; line-height: 1.5; }
@@ -123,7 +122,7 @@
   padding: 8px 14px;
   background: var(--field);
   border-bottom: 1px solid var(--rule);
-  font-family: var(--mono);
+  font-family: var(--code);
   font-size: 0.68rem;
   color: var(--ink-faint);
 }
@@ -148,7 +147,7 @@
   margin: 12px 0 10px;
   padding-bottom: 10px;
   border-bottom: 2px solid var(--rule-firm);
-  font-family: var(--mono);
+  font-family: var(--code);
   font-size: 0.72rem;
 }
 .terms div { display: flex; gap: 8px; }
@@ -176,7 +175,7 @@
   margin-top: 8px;
   padding-top: 8px;
   border-top: 1px solid var(--rule);
-  font-family: var(--mono);
+  font-family: var(--code);
   font-size: 0.68rem;
   color: var(--ink-faint);
 }

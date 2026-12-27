@@ -22,18 +22,20 @@ const HOLD = [
   500, // 0 empty drop zone
   700, // 1 file lands
   1000, // 2 reading
-  280, 280, 280, 280, 280, 280, // 3-8 rows appear
-  1000, // 9 evaluator's read
-  350, // 10 Draft all pressed
-  380, 380, 380, 380, 380, 380, // 11-16 rows drafted
-  1100, // 17 L.3 flagged
-  600, // 18 question appears
-  1900, // 19 typing
-  650, // 20 Save and redraft
-  800, // 21 L.3 answered
-  220, 220, 220, 220, 220, // 22-26 the rest marked answered after review
+  320, 320, 320, 320, // 3-6 rows appear
+  1000, // 7 evaluator's read
+  350, // 8 Draft all pressed
+  480, 480, 480, 480, // 9-12 rows drafted
+  1100, // 13 L.3 flagged
+  600, // 14 question appears
+  1900, // 15 typing
+  650, // 16 Save and redraft
+  800, // 17 L.3 answered
+  260, 260, 260, // 18-20 the rest marked answered after review
 ];
-const LAST = HOLD.length; // 27: done
+const LAST = HOLD.length; // 21: done
+const ROWS = 4; // enough to show the idea; six made this the busiest thing on the site
+const TYPING = 15;
 const TYPE_MS = 1700;
 const FLAGGED = 2; // L.3
 
@@ -82,15 +84,6 @@ function rows(): Row[] {
     },
     {
       ref: 'L.4',
-      req: translate({id: 'rfp.demo.l4.req', message: 'Describe your quality assurance process for deliverables.'}),
-      draft: translate({
-        id: 'rfp.demo.l4.draft',
-        message:
-          'Every deliverable gets an analyst peer check, then sign-off by the project manager against the acceptance criteria.',
-      }),
-    },
-    {
-      ref: 'L.5',
       req: translate({
         id: 'rfp.demo.l5.req',
         message: 'State whether your firm carries professional liability insurance of at least $1,000,000.',
@@ -100,21 +93,13 @@ function rows(): Row[] {
         message: 'Yes. Professional liability coverage of $2,000,000 per claim; certificate attached.',
       }),
     },
-    {
-      ref: 'L.6',
-      req: translate({id: 'rfp.demo.l6.req', message: 'Provide résumés for key personnel.'}),
-      draft: translate({
-        id: 'rfp.demo.l6.draft',
-        message: 'Résumés for Dana Whitfield and two senior analysts are in Appendix B.',
-      }),
-    },
   ];
 }
 
 // Citation marks per row: the passages in the company library each draft was written from.
-const CITES = ['[1][2]', '[2]', '[1]', '[1]', '[4]', '[2][4]'];
+const CITES = ['[1][2]', '[2]', '[1]', '[4]'];
 // The order rows are marked Answered after review, L.3 having been answered by the interview.
-const REVIEW_ORDER = [0, 1, 3, 4, 5];
+const REVIEW_ORDER = [0, 1, 3];
 
 function useReducedMotion(): boolean {
   const [reduced, setReduced] = useState(false);
@@ -190,14 +175,14 @@ export default function RfpMatrix(): React.ReactElement {
     return () => window.clearTimeout(t);
   }, [started, reduced, step]);
 
-  // Typing, during step 19.
+  // Typing.
   useEffect(() => {
     if (reduced) return;
-    if (step < 19) {
+    if (step < TYPING) {
       setTyped(0);
       return;
     }
-    if (step > 19) {
+    if (step > TYPING) {
       setTyped(answer.length);
       return;
     }
@@ -223,13 +208,13 @@ export default function RfpMatrix(): React.ReactElement {
   // ---- derived state ----
   const fileIn = step >= 1;
   const headerIn = step >= 2;
-  const shown = Math.max(0, Math.min(6, step - 2));
-  const evalIn = step >= 9;
-  const drafting = step >= 10 && step < 17;
-  const draftedCount = Math.max(0, Math.min(6, step - 10));
-  const flagged = step >= 17 && step < 21;
-  const l3Answered = step >= 21;
-  const reviewed = Math.max(0, Math.min(5, step - 21));
+  const shown = Math.max(0, Math.min(ROWS, step - 2));
+  const evalIn = step >= 7;
+  const drafting = step >= 8 && step < 13;
+  const draftedCount = Math.max(0, Math.min(ROWS, step - 8));
+  const flagged = step >= 13 && step < 17;
+  const l3Answered = step >= 17;
+  const reviewed = Math.max(0, Math.min(ROWS - 1, step - 17));
   const answeredSet = new Set<number>();
   if (l3Answered) answeredSet.add(FLAGGED);
   REVIEW_ORDER.slice(0, reviewed).forEach((i) => answeredSet.add(i));
@@ -255,9 +240,9 @@ export default function RfpMatrix(): React.ReactElement {
         className={styles.sheet}
         role="img"
         aria-label={translate({
-          id: 'rfp.demo.aria',
+          id: 'rfp.demo.aria4',
           message:
-            'A sample RFP is read into six requirements, drafted from the firm’s library with citations, one missing fact is flagged and answered, and the compliance matrix and filled document are ready to download.',
+            'A sample RFP is read into four requirements, drafted from the firm’s library with citations, one missing fact is flagged and answered, and the compliance matrix and filled document are ready to download.',
         })}>
         <div aria-hidden="true">
           {/* ---- head: the drop zone, replaced by the document's own header ---- */}
@@ -289,9 +274,9 @@ export default function RfpMatrix(): React.ReactElement {
               </div>
               <div className={styles.stack}>
                 <div className={styles.headLine} data-on={headerIn && !evalIn}>
-                  {shown < 6
+                  {shown < ROWS
                     ? translate({id: 'rfp.demo.reading', message: 'Reading…'})
-                    : translate({id: 'rfp.demo.found', message: '6 requirements'})}
+                    : translate({id: 'rfp.demo.found4', message: '4 things to answer'})}
                 </div>
                 <div className={styles.headLine} data-on={evalIn}>
                   <b>{translate({id: 'rfp.demo.evalRead', message: 'Evaluator’s read'})}</b>{' '}
@@ -359,10 +344,10 @@ export default function RfpMatrix(): React.ReactElement {
 
           {/* ---- the bottom: prompt, question, then the tally and the exports ---- */}
           <div className={`${styles.stack} ${styles.bottom}`}>
-            <div className={styles.prompt} data-on={step === 17}>
+            <div className={styles.prompt} data-on={step === 13}>
               {translate({id: 'rfp.demo.prompt', message: 'Answer 1 open item in a few questions'})}
             </div>
-            <div className={styles.question} data-on={step >= 18} data-done={l3Answered}>
+            <div className={styles.question} data-on={step >= 14} data-done={l3Answered}>
               <div className={styles.qLabel}>
                 {translate({id: 'rfp.demo.qLabel', message: 'A few questions'})}
               </div>
@@ -382,9 +367,9 @@ export default function RfpMatrix(): React.ReactElement {
                   ) : (
                     answer.slice(0, typed)
                   )}
-                  <span className={styles.caret} data-on={step === 19} />
+                  <span className={styles.caret} data-on={step === TYPING} />
                 </div>
-                <span className={styles.save} data-pressed={step === 20}>
+                <span className={styles.save} data-pressed={step === 16}>
                   {translate({id: 'rfp.demo.save', message: 'Save and redraft'})}
                 </span>
               </div>
@@ -393,7 +378,7 @@ export default function RfpMatrix(): React.ReactElement {
           <div className={styles.tally} data-on={l3Answered}>
             <span className={styles.count}>
               {translate(
-                {id: 'rfp.demo.tally', message: '{n} of 6 answered'},
+                {id: 'rfp.demo.tally4', message: '{n} of 4 answered'},
                 {n: String(answeredSet.size)},
               )}
             </span>

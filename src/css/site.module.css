@@ -1,0 +1,95 @@
+/* Shared by the public pages. A page picks its side with .berry or .navy; everything that takes a
+   color takes --accent. */
+.berry { --accent: var(--ink-sig); --accent-deep: var(--ink-sig-deep); --accent-wash: var(--blush); }
+.navy { --accent: #16263d; --accent-deep: #0c1828; --accent-wash: var(--mist); }
+
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); }
+.narrow { max-width: 760px; margin: 0 auto; padding: 0 var(--gutter); }
+
+/* ---- opening ---- */
+.hero { padding: clamp(3rem, 7vw, 5.4rem) 0 clamp(2rem, 4vw, 3rem); text-align: center; }
+.h1 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 5.6vw, 4.35rem);
+  line-height: 1.06;
+  letter-spacing: -0.024em;
+  color: var(--ink);
+  margin: 0 0 1.4rem;
+  text-wrap: balance;
+}
+.h1 em { display: block; color: var(--accent); font-style: italic; }
+.navy .h1 em { color: #3d5f86; }
+.lede { font-size: clamp(1.12rem, 1.5vw, 1.27rem); line-height: 1.55; color: var(--ink-soft); max-width: 38em; margin: 0 auto; text-wrap: balance; }
+.lede + .lede { margin-top: 0.35rem; }
+.ledeInk { color: var(--ink); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: center; margin-top: 1.8rem; }
+.left { justify-content: flex-start; }
+.go, .quiet { font-size: 1.02rem; font-weight: 600; text-decoration: none; }
+.go { display: inline-block; border-radius: 6px; padding: 0.82rem 1.45rem; background: var(--accent); color: #fff; }
+.go:hover { background: var(--accent-deep); color: #fff; text-decoration: none; }
+.quiet { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 0.35em; }
+.quiet:hover { color: var(--accent); text-decoration: underline; }
+.fine { font-size: 0.95rem; line-height: 1.55; color: var(--ink-faint); margin: 1.1rem 0 0; }
+
+/* ---- sections ---- */
+.section { padding: clamp(3.4rem, 8vw, 6.4rem) 0; }
+.tint { background: var(--accent-wash); }
+.head { max-width: 36em; margin: 0 0 clamp(1.8rem, 4vw, 2.8rem); }
+.center { margin-left: auto; margin-right: auto; text-align: center; }
+.h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.95rem, 3.7vw, 2.9rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 0.8rem;
+  text-wrap: balance;
+}
+.h3 { font-family: var(--serif); font-weight: 500; font-size: 1.48rem; line-height: 1.22; color: var(--ink); margin: 0 0 0.5rem; }
+.p { font-size: 1.1rem; line-height: 1.62; color: var(--ink-soft); margin: 0; text-wrap: pretty; }
+.p + .p { margin-top: 1rem; }
+
+/* Copy beside a working demo. */
+.split { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.split + .split { margin-top: clamp(3.6rem, 9vw, 7rem); }
+.top { align-items: start; }
+/* Copy that stays beside a demo taller than the screen. */
+.follow { position: sticky; top: calc(var(--ifm-navbar-height) + 3rem); }
+
+/* Steps are a real sequence, so they are numbered. */
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.8rem, 4vw, 3.4rem); list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.steps li { counter-increment: s; }
+.steps li::before { content: counter(s); display: block; font-family: var(--serif); font-style: italic; font-size: 2.1rem; line-height: 1; color: var(--accent); margin-bottom: 0.8rem; }
+
+.three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.8rem, 4vw, 3.4rem); }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2rem, 6vw, 5rem); }
+
+/* A plain list of what comes with it. */
+.list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+.list li { padding: 1.05rem 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); gap: 0.3rem 2rem; }
+.list b { font-weight: 600; color: var(--ink); font-size: 1.1rem; }
+.list span { color: var(--ink-soft); font-size: 1.06rem; line-height: 1.55; }
+
+/* ---- a two-way switch ---- */
+.switch { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 auto 2rem; padding: 5px; background: var(--field); border-radius: 10px; width: fit-content; max-width: 100%; }
+.switch button { font: inherit; font-size: 1rem; font-weight: 600; border: 0; background: transparent; color: var(--ink-soft); padding: 0.62rem 1.15rem; border-radius: 7px; cursor: pointer; }
+.switch button:hover { color: var(--ink); }
+.switch button[aria-selected='true'] { background: var(--panel); color: var(--ink); box-shadow: 0 1px 3px rgba(22, 38, 61, 0.14); }
+
+/* ---- close ---- */
+.close { padding: clamp(3.6rem, 8vw, 6.4rem) 0; background: var(--accent-wash); }
+.closeGrid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: clamp(2rem, 6vw, 5rem); align-items: end; }
+
+@media (max-width: 900px) {
+  .split, .closeGrid { grid-template-columns: minmax(0, 1fr); }
+  .follow { position: static; }
+  .steps, .three, .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 620px) {
+  .list li { grid-template-columns: minmax(0, 1fr); }
+  .switch { width: 100%; }
+  .switch button { flex: 1 1 100%; }
+}

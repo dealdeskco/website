@@ -1,0 +1,17 @@
+.founder { background: var(--blush); padding: clamp(2.6rem, 7vw, 5.6rem) 0; }
+.inner { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); }
+.founder[data-photos='true'] .inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.founder[data-photos='false'] .words { max-width: 640px; margin: 0 auto; }
+.lead { font-family: var(--serif); font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.32; color: var(--ink); margin: 0 0 1.5rem; }
+.words p + p { margin-top: 1rem; }
+.by { margin: 2rem 0 0 !important; padding-top: 1.2rem; border-top: 1.5px solid var(--ink-sig); }
+.by b { display: block; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.75rem; color: var(--ink-sig); }
+.by span { color: var(--ink-soft); }
+/* The painting photo leads, tall; the portrait overlaps its lower corner like prints on a desk. */
+.photos { position: relative; padding: 0 16% 12% 0; }
+.photos img { display: block; object-fit: cover; }
+.main { width: 100%; aspect-ratio: 4 / 5; }
+.photos:has(> img:only-child) { padding: 0; }
+.second { position: absolute; right: 0; bottom: 0; width: 46%; aspect-ratio: 4 / 5; border: 8px solid var(--blush); }
+.markWell { display: grid; place-items: center; }
+@media (max-width: 820px) { .founder[data-photos='true'] .inner { grid-template-columns: minmax(0, 1fr); } }

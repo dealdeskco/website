@@ -11,10 +11,6 @@
     "message": "Empresa",
     "description": "The title of the footer links column with title=Company in the footer"
   },
-  "link.item.label.How it works": {
-    "message": "Cómo funciona",
-    "description": "The label of footer link with label=How it works linking to /how-it-works"
-  },
   "link.item.label.Pricing": {
     "message": "Precios",
     "description": "The label of footer link with label=Pricing linking to /pricing"
@@ -55,16 +51,28 @@
     "message": "Términos",
     "description": "The label of footer link with label=Terms linking to /legal/terms"
   },
-  "link.item.label.Answering RFPs": {
-    "message": "Respuesta a licitaciones",
-    "description": "The label of footer link with label=Answering RFPs linking to /rfp"
-  },
-  "link.item.label.Use with your AI agent": {
-    "message": "Úselo con su agente de IA",
-    "description": "The label of footer link with label=Use with your AI agent linking to /agents"
-  },
   "link.item.label.Developers": {
     "message": "Desarrolladores",
     "description": "The label of footer link with label=Developers linking to /developers"
+  },
+  "link.item.label.Quotes & proposals": {
+    "message": "Cotizaciones y propuestas",
+    "description": "The label of footer link with label=Quotes & proposals linking to /quotes"
+  },
+  "link.item.label.Our story": {
+    "message": "Nuestra historia",
+    "description": "The label of footer link with label=Our story linking to /our-story"
+  },
+  "link.item.label.FAQ": {
+    "message": "Preguntas frecuentes",
+    "description": "The label of footer link with label=FAQ linking to /faq"
+  },
+  "link.item.label.Use with your AI assistant": {
+    "message": "Úselo con su asistente de IA",
+    "description": "The label of footer link with label=Use with your AI assistant linking to /agents"
+  },
+  "link.item.label.Contracts & grants": {
+    "message": "Contratos y subvenciones",
+    "description": "The label of footer link with label=Contracts & grants linking to /rfp"
   }
 }

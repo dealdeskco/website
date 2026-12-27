@@ -58,18 +58,14 @@ export default function Contact(): React.ReactElement {
       <div className={styles.wrap}>
         <div className={styles.inner}>
           <div className={styles.copy}>
-            <span className={styles.kicker}><Translate id="contact.kicker">Contact</Translate></span>
-            <h1 className={styles.h1}><Translate id="contact.title">Tell us what you are quoting.</Translate></h1>
+            <h1 className={styles.h1}><Translate id="contact.title2">Tell us about your work.</Translate></h1>
             <p className={styles.lede}>
-              <Translate id="contact.lede">
-                Questions about pricing, whether it fits your trade, or what happens to a document
-                after it is signed — send them here and a human will answer.
-              </Translate>
+              <Translate id="contact.lede2">Ask about pricing, whether Deal Desk fits your trade, or how to find and answer bids. A person will write back.</Translate>
             </p>
             <p className={styles.small}>
               <Translate id="contact.existing">
                 Already using Deal Desk and need help with a live deal? Reply to any email the
-                product sent you — those reach us faster. We reply within one business day.
+                product sent you. Those reach us faster. We reply within one business day.
               </Translate>
             </p>
           </div>
@@ -78,7 +74,7 @@ export default function Contact(): React.ReactElement {
             {state === 'sent' ? (
               <div className={styles.done} role="status">
                 <div className={styles.doneTick}>✓</div>
-                <h2><Translate id="contact.sent.heading">Thanks — that reached us.</Translate></h2>
+                <h2><Translate id="contact.sent.heading">Thanks. That reached us.</Translate></h2>
                 <p><Translate id="contact.sent.body">We reply to everything, usually within a working day.</Translate></p>
               </div>
             ) : (
